@@ -2,7 +2,7 @@
 
 This repository is the public reproducibility artifact for the manuscript:
 
-"State-conditioned residual-Jacobian verification for a nonlinear multiphase
+"State-conditioned residual-Jacobian verification of a multiphase
 poromechanics user element"
 
 The archived Zenodo record retains its original artifact title,
@@ -10,6 +10,10 @@ The archived Zenodo record retains its original artifact title,
 
 The manuscript title was revised during development; the archived scientific
 evidence and DOI remain unchanged.
+
+Current manuscript version: v1.9. The manuscript and figure files in this
+repository's v0.8.2 artifact retain their historical version and should not
+be mistaken for the v1.9 submission files.
 
 ## Persistent identifiers
 
