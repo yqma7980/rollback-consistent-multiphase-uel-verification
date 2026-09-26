@@ -1,0 +1,57 @@
+{
+  "branch": {
+    "branch_crossing_count": 0,
+    "branch_distance_ratio": 273332.33333333343,
+    "finite": 1,
+    "saturation_max": 0.255,
+    "saturation_min": 0.255
+  },
+  "case": {
+    "dtime_s": 20.0,
+    "increments": 1,
+    "nx": 2,
+    "ny": 2
+  },
+  "environment": {
+    "mkl_num_threads": "1",
+    "numpy": "2.4.3",
+    "omp_num_threads": "1",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "scipy": "1.17.1"
+  },
+  "finite": true,
+  "free_dofs": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "metric_pass": false,
+  "metrics": {
+    "aggregate_residual_reconstruction": 5.820766091346741e-10,
+    "boundary_quadrature_closed_form": 1.0842021724855044e-19,
+    "boundary_term_reconstruction": 4.93284649435853e-13,
+    "candidate_svars_replay_parity": 0.0,
+    "candidate_svars_semantic_difference": 3.257819027901155e-11,
+    "element_rhs_replay_parity": 0.0,
+    "free_residual": 1.0,
+    "global_matrix_replay_parity": 0.0,
+    "global_rhs_replay_parity": 0.0,
+    "internal_term_reconstruction": 8.682832230988424e-11,
+    "matrix_recomposition": 0.0,
+    "reaction_boundary_difference": 2.256425619106019e-14,
+    "rp_residual": 1.834288051878935e-14,
+    "rs_residual": 2.2294898188642584e-14,
+    "ru_residual": 3.96923755539412e-16,
+    "volume_quadrature_closed_form": 9.094947017729273e-16,
+    "volume_term_reconstruction": 1.3442483478915559e-11
+  },
+  "process_id": 65640,
+  "run_id": "PROCESS2",
+  "schema_version": "1.0",
+  "state_mutation_count": 0,
+  "status": "FAIL",
+  "study_id": "P01_IJNAMG_G1_PATCH_CLOSURE_20260818",
+  "termwise_pass": true
+}

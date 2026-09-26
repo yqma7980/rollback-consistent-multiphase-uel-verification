@@ -1,0 +1,38 @@
+{
+  "schema_version": "P01-IJNAMG-G1-HOST-AB-AUDIT-1.0",
+  "classification": "HOST_AB_NOT_AVAILABLE_BUT_BOUNDED_CLAIM_VALID",
+  "same_deck_host_ab_executed_in_g1": false,
+  "new_abaqus_execution_started": false,
+  "historical_unsafe_source_found": true,
+  "historical_repaired_source_found": true,
+  "historical_unsafe_accepted_increment_count": 0,
+  "historical_unsafe_host_status": "BLOCKED_HOST_RUNTIME_BEFORE_FIRST_ACCEPTED_INCREMENT",
+  "controlled_fault_hook_active": true,
+  "controlled_fault_fixed_cutback_lock_difference": 0.0,
+  "controlled_fault_classification": "NEGATIVE_CONTROLLED_FAULT_SPLIT_NOT_OBSERVED",
+  "controlled_fault_independent_b_repeat": "NOT_RUN_HARD_STOP_AFTER_ROW_11",
+  "e1_status": "PRE_REGISTERED_NOT_EXECUTED",
+  "missing_decisive_assets": [
+    "completed unsafe clean and forced accepted-state runs",
+    "completed repaired clean and forced accepted-state runs under the same E1 deck",
+    "two fresh processes for each E1 trajectory",
+    "execution-time M0 and M1 executable hashes",
+    "shared E1 deck hash",
+    "trigger instrumentation hash and noninterference evidence",
+    "complete compiler/linker and environment identity",
+    "accepted-state causal comparison vector"
+  ],
+  "allowed_manuscript_claim": "The standalone CAP_REF harness demonstrates call-history dependence, and the solver-managed repair is supported on its bounded tested host path; a complete same-deck unsafe-versus-repaired Abaqus causal comparator remains unavailable.",
+  "forbidden_claims": [
+    "the historical unsafe Abaqus implementation produced accepted-state path dependence on the registered deck",
+    "the controlled host fault produced a positive path split",
+    "all Abaqus rollback paths are safe after the repair",
+    "engineering-scale applicability or production readiness"
+  ],
+  "source_records": [
+    "verification/WP08b/WP08b_BLOCKED_HOST_RUNTIME_REPORT_20260729.md",
+    "verification/WP08b_r2/WP08b_r2_IMPLEMENTATION_AND_REGISTERED_P1_REPORT_20260729.md",
+    "verification/Paper1_E1_M0M1_HostComparator_PreRegistration_20260809/STATUS.md",
+    "verification/Paper1_E1_M0M1_HostComparator_PreRegistration_20260809/PRE_REGISTRATION_AND_SCOPE_LOCK.md"
+  ]
+}
