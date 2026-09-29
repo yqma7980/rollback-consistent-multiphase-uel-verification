@@ -1,0 +1,13 @@
+{
+  "material": {"E_MPa":210000,"nu":0.3,"yield_MPa":250,"H_MPa":2000},
+  "axial_levels": [0.0005,0.006,0.001],
+  "heldout_strains": [[0,0,0,0.001,0,0],[0.001,0.001,0.001,0.012,0.002,-0.003],[0.001,0.001,0.001,0.002,0.001,0],[0,0,0,-0.01,0.003,0.001]],
+  "fd_steps": [0.000001,0.0000001,0.00000001],
+  "fd_relative_limit":0.00001,
+  "native_normalized_stress_limit":0.00002,
+  "native_alpha_absolute_limit":0.0000002,
+  "host_budget":16,
+  "host_timeout_seconds":600,
+  "host_cpus":1,
+  "interpretation":"Constructed mechanism study; no automatic historical CAP_REF causality or method superiority inference."
+}

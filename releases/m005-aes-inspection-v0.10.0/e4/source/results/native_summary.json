@@ -1,0 +1,3006 @@
+[
+  {
+    "id": "H01",
+    "deck": "H_BUILTIN",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.173753003058664e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          7.022004524128547e-31,
+          1.2458395062783197e-30,
+          7.022004524128547e-31,
+          80.76923370361328,
+          -0.0,
+          2.736568105605184e-16
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          80.76923076923077,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          4.7976475528075605e-23
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 6.1027611462780025e-09,
+        "alpha_max_error": 4.360824375215788e-11,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          142.24639892578125,
+          21.884061813354492,
+          -32.82609176635742
+        ],
+        "alpha_first_point": 0.002839259337633848,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          142.24639616122377,
+          21.884060947880588,
+          -32.82609142182089
+        ],
+        "reference_alpha": 0.0028392592940256044,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3089504261458123e-09,
+        "alpha_max_error": 6.888247090774957e-11,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          144.42263793945312,
+          25.27883529663086,
+          -37.918251037597656
+        ],
+        "alpha_first_point": 0.006152710877358913,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          144.42263736603803,
+          25.27883436720229,
+          -37.91825155080343
+        ],
+        "reference_alpha": 0.006152710946241384,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 6.247341064709875e-09,
+        "alpha_max_error": 1.975573489521043e-10,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -144.9254913330078,
+          -8.438759803771973,
+          46.49909973144531
+        ],
+        "alpha_first_point": 0.0070135751739144325,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -144.92549708258937,
+          -8.438760111160288,
+          46.49909956692554
+        ],
+        "reference_alpha": 0.007013574976357084,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 5.728157311030321e-09,
+        "alpha_max_error": 1.767799361757083e-10,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -148.56301879882812,
+          -13.217424392700195,
+          45.38686752319336
+        ],
+        "alpha_first_point": 0.010015658102929592,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -148.5630136449996,
+          -13.217424383526854,
+          45.38686869226321
+        ],
+        "reference_alpha": 0.010015657926149656,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 0.5,
+        "stress_max_normalized_error": 9.031538351583092e-09,
+        "alpha_max_error": 1.6529777546736568e-11,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          -157.56117248535156,
+          16.809703826904297,
+          21.34351921081543
+        ],
+        "alpha_first_point": 0.013465610332787037,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          -157.56116814379118,
+          16.809704111190687,
+          21.34351908041887
+        ],
+        "reference_alpha": 0.013465610349316814,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.855363119308161e-08,
+        "alpha_max_error": 8.470052020870256e-10,
+        "stress_first_point": [
+          0.0,
+          5.684341886080802e-14,
+          5.684341886080802e-14,
+          -161.33177185058594,
+          24.514413833618164,
+          15.507742881774902
+        ],
+        "alpha_first_point": 0.016957877203822136,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          -161.33176471218354,
+          24.514413824911625,
+          15.507742882928916
+        ],
+        "reference_alpha": 0.016957876356816934,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      }
+    ],
+    "max_stress_normalized_error": 2.855363119308161e-08,
+    "max_alpha_error": 8.470052020870256e-10,
+    "reference_screen_pass": true
+  },
+  {
+    "id": "H02",
+    "deck": "H_A_P0",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.173753003058664e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          7.022004524128547e-31,
+          1.2458395062783197e-30,
+          7.022004524128547e-31,
+          80.76923370361328,
+          0.0,
+          2.736568105605184e-16
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          80.76923076923077,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          4.7976475528075605e-23
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 6.1027611462780025e-09,
+        "alpha_max_error": 4.360824375215788e-11,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          142.24639892578125,
+          21.884061813354492,
+          -32.82609176635742
+        ],
+        "alpha_first_point": 0.002839259337633848,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          142.24639616122377,
+          21.884060947880588,
+          -32.82609142182089
+        ],
+        "reference_alpha": 0.0028392592940256044,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3089504261458123e-09,
+        "alpha_max_error": 6.888247090774957e-11,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          144.42263793945312,
+          25.27883529663086,
+          -37.918251037597656
+        ],
+        "alpha_first_point": 0.006152710877358913,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          144.42263736603803,
+          25.27883436720229,
+          -37.91825155080343
+        ],
+        "reference_alpha": 0.006152710946241384,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 6.247341064709875e-09,
+        "alpha_max_error": 1.975573489521043e-10,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -144.9254913330078,
+          -8.438759803771973,
+          46.49909973144531
+        ],
+        "alpha_first_point": 0.0070135751739144325,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -144.92549708258937,
+          -8.438760111160288,
+          46.49909956692554
+        ],
+        "reference_alpha": 0.007013574976357084,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 5.728157311030321e-09,
+        "alpha_max_error": 1.767799361757083e-10,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -148.56301879882812,
+          -13.217424392700195,
+          45.38686752319336
+        ],
+        "alpha_first_point": 0.010015658102929592,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -148.5630136449996,
+          -13.217424383526854,
+          45.38686869226321
+        ],
+        "reference_alpha": 0.010015657926149656,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 0.5,
+        "stress_max_normalized_error": 9.031538351583092e-09,
+        "alpha_max_error": 1.6529777546736568e-11,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          -157.56117248535156,
+          16.809703826904297,
+          21.34351921081543
+        ],
+        "alpha_first_point": 0.013465610332787037,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          -157.56116814379118,
+          16.809704111190687,
+          21.34351908041887
+        ],
+        "reference_alpha": 0.013465610349316814,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.855363119308161e-08,
+        "alpha_max_error": 8.470052020870256e-10,
+        "stress_first_point": [
+          5.684341886080802e-14,
+          1.1368683772161603e-13,
+          5.684341886080802e-14,
+          -161.33177185058594,
+          24.514413833618164,
+          15.507742881774902
+        ],
+        "alpha_first_point": 0.016957877203822136,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          -161.33176471218354,
+          24.514413824911625,
+          15.507742882928916
+        ],
+        "reference_alpha": 0.016957876356816934,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      }
+    ],
+    "max_stress_normalized_error": 2.855363119308161e-08,
+    "max_alpha_error": 8.470052020870256e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 224,
+    "rejection_call_records": 0,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 192,
+    "smooth_fd_pass": 192,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 32,
+    "max_smooth_fd_error": 1.44565610905323e-08,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "H03",
+    "deck": "H_A_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.173753003058664e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          7.022004524128547e-31,
+          1.2458395062783197e-30,
+          7.022004524128547e-31,
+          80.76923370361328,
+          0.0,
+          2.736568105605184e-16
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          80.76923076923077,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          4.7976475528075605e-23
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 6.1027611462780025e-09,
+        "alpha_max_error": 4.360824375215788e-11,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          142.24639892578125,
+          21.884061813354492,
+          -32.82609176635742
+        ],
+        "alpha_first_point": 0.002839259337633848,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          142.24639616122377,
+          21.884060947880588,
+          -32.82609142182089
+        ],
+        "reference_alpha": 0.0028392592940256044,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3089504261458123e-09,
+        "alpha_max_error": 6.888247090774957e-11,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          144.42263793945312,
+          25.27883529663086,
+          -37.918251037597656
+        ],
+        "alpha_first_point": 0.006152710877358913,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          144.42263736603803,
+          25.27883436720229,
+          -37.91825155080343
+        ],
+        "reference_alpha": 0.006152710946241384,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 6.247341064709875e-09,
+        "alpha_max_error": 1.975573489521043e-10,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -144.9254913330078,
+          -8.438759803771973,
+          46.49909973144531
+        ],
+        "alpha_first_point": 0.0070135751739144325,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -144.92549708258937,
+          -8.438760111160288,
+          46.49909956692554
+        ],
+        "reference_alpha": 0.007013574976357084,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 5.728157311030321e-09,
+        "alpha_max_error": 1.767799361757083e-10,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -148.56301879882812,
+          -13.217424392700195,
+          45.38686752319336
+        ],
+        "alpha_first_point": 0.010015658102929592,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -148.5630136449996,
+          -13.217424383526854,
+          45.38686869226321
+        ],
+        "reference_alpha": 0.010015657926149656,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 0.5,
+        "stress_max_normalized_error": 9.031538351583092e-09,
+        "alpha_max_error": 1.6529777546736568e-11,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          -157.56117248535156,
+          16.809703826904297,
+          21.34351921081543
+        ],
+        "alpha_first_point": 0.013465610332787037,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          -157.56116814379118,
+          16.809704111190687,
+          21.34351908041887
+        ],
+        "reference_alpha": 0.013465610349316814,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.855363119308161e-08,
+        "alpha_max_error": 8.470052020870256e-10,
+        "stress_first_point": [
+          5.684341886080802e-14,
+          1.1368683772161603e-13,
+          5.684341886080802e-14,
+          -161.33177185058594,
+          24.514413833618164,
+          15.507742881774902
+        ],
+        "alpha_first_point": 0.016957877203822136,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          -161.33176471218354,
+          24.514413824911625,
+          15.507742882928916
+        ],
+        "reference_alpha": 0.016957876356816934,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      }
+    ],
+    "max_stress_normalized_error": 2.855363119308161e-08,
+    "max_alpha_error": 8.470052020870256e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 256,
+    "rejection_call_records": 16,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 224,
+    "smooth_fd_pass": 224,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 32,
+    "max_smooth_fd_error": 1.44565610905323e-08,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "H04",
+    "deck": "H_B_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.173753003058664e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          7.022004524128547e-31,
+          1.2458395062783197e-30,
+          7.022004524128547e-31,
+          80.76923370361328,
+          0.0,
+          2.736568105605184e-16
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          80.76923076923077,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          4.7976475528075605e-23
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 0.6281626090232383,
+        "alpha_max_error": 0.004479868846781547,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          -144.6114959716797,
+          -27.355131149291992,
+          41.03269577026367
+        ],
+        "alpha_first_point": 0.007319128140807152,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          142.24639616122377,
+          21.884060947880588,
+          -32.82609142182089
+        ],
+        "reference_alpha": 0.0028392592940256044,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 0.003029236165231599,
+        "alpha_max_error": 0.002314397065004343,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          146.72323608398438,
+          26.15682601928711,
+          -39.2352409362793
+        ],
+        "alpha_first_point": 0.008467108011245728,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          144.42263736603803,
+          25.27883436720229,
+          -37.91825155080343
+        ],
+        "reference_alpha": 0.006152710946241384,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 0.0029069644286995005,
+        "alpha_max_error": 0.0022767625862039516,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -147.5428924560547,
+          -8.164223670959473,
+          47.00673294067383
+        ],
+        "alpha_first_point": 0.009290337562561035,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -144.92549708258937,
+          -8.438760111160288,
+          46.49909956692554
+        ],
+        "reference_alpha": 0.007013574976357084,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 0.002854421410125914,
+        "alpha_max_error": 0.0022766908535882934,
+        "stress_first_point": [
+          525.0,
+          525.0,
+          525.0,
+          -151.10150146484375,
+          -13.30422306060791,
+          46.082374572753906
+        ],
+        "alpha_first_point": 0.01229234877973795,
+        "reference_stress": [
+          524.9999999999999,
+          524.9999999999999,
+          524.9999999999999,
+          -148.5630136449996,
+          -13.217424383526854,
+          45.38686869226321
+        ],
+        "reference_alpha": 0.010015657926149656,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 0.5,
+        "stress_max_normalized_error": 0.005460071437958285,
+        "alpha_max_error": 0.002276384255151531,
+        "stress_first_point": [
+          262.5,
+          262.5,
+          262.5,
+          -160.14910888671875,
+          16.995712280273438,
+          21.782670974731445
+        ],
+        "alpha_first_point": 0.015741994604468346,
+        "reference_stress": [
+          262.49999999999994,
+          262.49999999999994,
+          262.49999999999994,
+          -157.56116814379118,
+          16.809704111190687,
+          21.34351908041887
+        ],
+        "reference_alpha": 0.013465610349316814,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      },
+      {
+        "step": "LOAD4",
+        "time": 1.0,
+        "stress_max_normalized_error": 0.010517574950269256,
+        "alpha_max_error": 0.0022762985056870716,
+        "stress_first_point": [
+          2.8421709430404007e-13,
+          3.410605131648481e-13,
+          3.410605131648481e-13,
+          -163.9219512939453,
+          24.855308532714844,
+          15.805124282836914
+        ],
+        "alpha_first_point": 0.019234174862504005,
+        "reference_stress": [
+          0.0,
+          0.0,
+          0.0,
+          -161.33176471218354,
+          24.514413824911625,
+          15.507742882928916
+        ],
+        "reference_alpha": 0.016957876356816934,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 16
+      }
+    ],
+    "max_stress_normalized_error": 0.6281626090232383,
+    "max_alpha_error": 0.004479868846781547,
+    "reference_screen_pass": false,
+    "trace_rows": 256,
+    "rejection_call_records": 16,
+    "reuse_call_records": 32,
+    "max_used_host_state_difference": 0.01020432133887473,
+    "smooth_calls": 224,
+    "smooth_fd_pass": 224,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 32,
+    "max_smooth_fd_error": 1.511729500580086e-08,
+    "fault_reused_at_rejected_start": true
+  },
+  {
+    "id": "R01",
+    "deck": "A_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -1.9791457961630857e-30,
+          -2.3998366160504596e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 96,
+    "rejection_call_records": 8,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 88,
+    "smooth_fd_pass": 88,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 7.500702862577358e-09,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "R02",
+    "deck": "B_P0",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -1.9791457961630857e-30,
+          -2.3998366160504596e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 80,
+    "rejection_call_records": 0,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 72,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 7.500702862577358e-09,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "R03",
+    "deck": "B_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 0.35745425639415196,
+        "alpha_max_error": 0.0018183249404292513,
+        "stress_first_point": [
+          443.1880798339844,
+          631.5309448242188,
+          631.5309448242188,
+          -2.22332926282889e-30,
+          -1.0837274105185684e-15,
+          -1.401298464324817e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -3.851079736683718e-30,
+          3.294781346691489e-15,
+          -4.203895392974451e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -5.5207594357555404e-30,
+          1.0899743215179607e-17,
+          -8.986476577290544e-31
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -1.8027655959690953e-30,
+          -1.532146652794995e-15,
+          -2.802596928649634e-45
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 0.35745425639415196,
+    "max_alpha_error": 0.0018183249404292513,
+    "reference_screen_pass": false,
+    "trace_rows": 96,
+    "rejection_call_records": 8,
+    "reuse_call_records": 16,
+    "max_used_host_state_difference": 0.00294395465994962,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 72,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 24,
+    "max_smooth_fd_error": 6.61823861010478e-09,
+    "fault_reused_at_rejected_start": true
+  },
+  {
+    "id": "R04",
+    "deck": "C_P0",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -2.877793359852592e-30,
+          -2.3998366160504596e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 80,
+    "rejection_call_records": 0,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 32,
+    "smooth_fd_fail": 40,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 0.3948982298258688,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "R05",
+    "deck": "C_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -2.877793359852592e-30,
+          -2.3998366160504596e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 96,
+    "rejection_call_records": 8,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 88,
+    "smooth_fd_pass": 40,
+    "smooth_fd_fail": 48,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 0.4251912166352913,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "R06",
+    "deck": "D_P0",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -2.877793359852592e-30,
+          -2.3998366160504596e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 80,
+    "rejection_call_records": 0,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 32,
+    "smooth_fd_fail": 40,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 0.3948982298258688,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "R07",
+    "deck": "D_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 0.35745425639415196,
+        "alpha_max_error": 0.0018183249404292513,
+        "stress_first_point": [
+          443.1880798339844,
+          631.5309448242188,
+          631.5309448242188,
+          -1.234816754691337e-30,
+          -1.0837274105185684e-15,
+          -1.401298464324817e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -3.851079736683718e-30,
+          3.294781346691489e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -6.2295005268154664e-30,
+          1.0899743215179607e-17,
+          -0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -1.8027655959690953e-30,
+          -1.532146652794995e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 0.35745425639415196,
+    "max_alpha_error": 0.0018183249404292513,
+    "reference_screen_pass": false,
+    "trace_rows": 96,
+    "rejection_call_records": 8,
+    "reuse_call_records": 16,
+    "max_used_host_state_difference": 0.00294395465994962,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 40,
+    "smooth_fd_fail": 32,
+    "near_switch_calls": 24,
+    "max_smooth_fd_error": 0.4251912166352913,
+    "fault_reused_at_rejected_start": true
+  },
+  {
+    "id": "S01R",
+    "deck": "BUILTIN",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          -1.401298464324817e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -2.877793359852592e-30,
+          -2.3998366160504596e-15,
+          -1.401298464324817e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true
+  },
+  {
+    "id": "S02",
+    "deck": "A_P0",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -1.9791457961630857e-30,
+          -2.3998366160504596e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 80,
+    "rejection_call_records": 0,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 72,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 7.500702862577358e-09,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "T01",
+    "deck": "A_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.143198670713892e-08,
+        "alpha_max_error": 3.5540382919627134e-11,
+        "stress_first_point": [
+          736.91748046875,
+          484.666259765625,
+          484.666259765625,
+          1.2570583303230195e-30,
+          -1.9722935595502993e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.0011256297584623098,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -4.993725697208435e-31,
+          8.840448989175242e-16,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -1.9791457961630857e-30,
+          -2.3998366160504596e-15,
+          0.0
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -2.3376604764972116e-31,
+          -2.660659448091977e-15,
+          -0.0
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 4.5574691723802425e-08,
+    "max_alpha_error": 2.2567271662499166e-10,
+    "reference_screen_pass": true,
+    "trace_rows": 96,
+    "rejection_call_records": 8,
+    "reuse_call_records": 0,
+    "max_used_host_state_difference": 0.0,
+    "smooth_calls": 88,
+    "smooth_fd_pass": 88,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 8,
+    "max_smooth_fd_error": 7.500702862577358e-09,
+    "fault_reused_at_rejected_start": false
+  },
+  {
+    "id": "T02",
+    "deck": "B_P1",
+    "frames": [
+      {
+        "step": "LOAD1",
+        "time": 1.0,
+        "stress_max_normalized_error": 2.8218936140506082e-08,
+        "alpha_max_error": 0.0,
+        "stress_first_point": [
+          141.34616088867188,
+          60.57692337036133,
+          60.57692337036133,
+          4.756841486223949e-31,
+          2.736568105605184e-16,
+          -0.0
+        ],
+        "alpha_first_point": 0.0,
+        "reference_stress": [
+          141.34615384615384,
+          60.576923076923066,
+          60.576923076923066,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 0.5,
+        "stress_max_normalized_error": 0.35745425639415196,
+        "alpha_max_error": 0.0018183249404292513,
+        "stress_first_point": [
+          443.1880798339844,
+          631.5309448242188,
+          631.5309448242188,
+          -2.22332926282889e-30,
+          -1.0837274105185684e-15,
+          -1.401298464324817e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          736.9175062972272,
+          484.6662468513864,
+          484.6662468513864,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.001125629722921927,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD2",
+        "time": 1.0,
+        "stress_max_normalized_error": 1.3782971587390817e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          1220.5919189453125,
+          964.7040405273438,
+          964.7040405273438,
+          -3.851079736683718e-30,
+          3.294781346691489e-15,
+          -4.203895392974451e-45
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          1220.591939546598,
+          964.704030226701,
+          964.704030226701,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 0.5,
+        "stress_max_normalized_error": 3.348821274193386e-08,
+        "alpha_max_error": 3.40154640565693e-12,
+        "stress_first_point": [
+          513.8611450195312,
+          661.8193969726562,
+          661.8193969726562,
+          -5.5207594357555404e-30,
+          1.0899743215179607e-17,
+          -8.986476577290544e-31
+        ],
+        "alpha_first_point": 0.002943954663351178,
+        "reference_stress": [
+          513.861170315829,
+          661.8194148420857,
+          661.8194148420857,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.0029439546599496318,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      },
+      {
+        "step": "LOAD3",
+        "time": 1.0,
+        "stress_max_normalized_error": 4.5574691723802425e-08,
+        "alpha_max_error": 2.2567271662499166e-10,
+        "stress_first_point": [
+          2.79306697845459,
+          261.10345458984375,
+          261.10345458984375,
+          -1.8027655959690953e-30,
+          -1.532146652794995e-15,
+          -2.802596928649634e-45
+        ],
+        "alpha_first_point": 0.004155199509114027,
+        "reference_stress": [
+          2.7930670202855197,
+          261.1034664898574,
+          261.1034664898574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference_alpha": 0.004155199734786744,
+        "net_reaction": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "field_precision": [
+          "SINGLE_PRECISION"
+        ],
+        "point_count": 8
+      }
+    ],
+    "max_stress_normalized_error": 0.35745425639415196,
+    "max_alpha_error": 0.0018183249404292513,
+    "reference_screen_pass": false,
+    "trace_rows": 96,
+    "rejection_call_records": 8,
+    "reuse_call_records": 16,
+    "max_used_host_state_difference": 0.00294395465994962,
+    "smooth_calls": 72,
+    "smooth_fd_pass": 72,
+    "smooth_fd_fail": 0,
+    "near_switch_calls": 24,
+    "max_smooth_fd_error": 6.61823861010478e-09,
+    "fault_reused_at_rejected_start": true
+  }
+]

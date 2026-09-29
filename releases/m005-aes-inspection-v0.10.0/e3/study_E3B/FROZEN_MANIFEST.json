@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\run_context\\inputs\\C0_private.for",
+      "bytes": 427853,
+      "sha256": "b14017ef493cf2b9a4f1d7f4c7222e408704e241e4511b8c6d298b1e55aaa7bf"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\run_context\\inputs\\P0.inp",
+      "bytes": 936,
+      "sha256": "c88fb4f407ab789752ecb2346e716fe6b5892902c8df42cf8e342cb1654cd80a"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\run_context\\inputs\\P1.inp",
+      "bytes": 952,
+      "sha256": "a3328c5d6ba404171968148d5c420537632ecba9aa7bf75043b27692733b36ca"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\run_context\\inputs\\wp08b_patch_model.inc",
+      "bytes": 641,
+      "sha256": "b02ec14e9ccc02ddae15b3787d615608dcecf60b7d88f706a6015372429c0e3f"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\PROTOCOL.md",
+      "bytes": 1915,
+      "sha256": "a3142197853d27d48a998e0647cebd5c4ceab083484fbc507297c317d95299ab"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\prepare.py",
+      "bytes": 1500,
+      "sha256": "a3b89300b6807a8d262a68563131d67e6fb04bce28c8da3931db2602f2be49a8"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\run.py",
+      "bytes": 1232,
+      "sha256": "dc301006dc9cb870bdc533f63f51708523211751d5b5d70ec6f4ce2f05823dd3"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\launch_g0.cmd",
+      "bytes": 822,
+      "sha256": "5bf0d8f7f14eb01ec965d89b671cf37ca8703c65727bdcbd013fbc24f693b6bd"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E3B_HOST_TRACE_CLOSURE_20260928\\run_context\\extract_odb.py",
+      "bytes": 1713,
+      "sha256": "3749cc9757911dc6964ea6a6b486a7faeb53fbe7485987f340e2c1265c27272b"
+    }
+  ]
+}

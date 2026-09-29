@@ -1,0 +1,1338 @@
+{
+  "source": "e2g0.odb",
+  "steps": [
+    {
+      "name": "INITIALIZE_BASE",
+      "timePeriod": 600.0,
+      "previous_time": 0.0
+    },
+    {
+      "name": "COMMIT_CHANGED_REFERENCE",
+      "timePeriod": 60.0,
+      "previous_time": 600.0
+    },
+    {
+      "name": "REPLAY_FIXED30",
+      "timePeriod": 60.0,
+      "previous_time": 660.0
+    }
+  ],
+  "fields": [
+    {
+      "step": "INITIALIZE_BASE",
+      "increment": 0,
+      "step_time": 0.0,
+      "total_time": 0.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "INITIALIZE_BASE",
+      "increment": 0,
+      "step_time": 0.0,
+      "total_time": 0.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "INITIALIZE_BASE",
+      "increment": 1,
+      "step_time": 600.0,
+      "total_time": 600.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            3.1198523359024e-36,
+            9.359557366439607e-36
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            9.359557366439607e-36
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            9.359557366439607e-36
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2.661336513538503e-30,
+            0.006663348991423845
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.006663348991423845
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.006663348991423845
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            3.1198523359024e-36,
+            0.01332669798284769
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.01332669798284769
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.01332669798284769
+          ]
+        }
+      ]
+    },
+    {
+      "step": "INITIALIZE_BASE",
+      "increment": 1,
+      "step_time": 600.0,
+      "total_time": 600.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661339.5,
+            -2.3283064365386963e-10
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -4.0745362639427185e-10
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661339.5,
+            -4.656612873077393e-10
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5322679.0,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -5322679.0,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661339.5,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661339.5,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "COMMIT_CHANGED_REFERENCE",
+      "increment": 0,
+      "step_time": 0.0,
+      "total_time": 600.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            3.1198523359024e-36,
+            9.359557366439607e-36
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            9.359557366439607e-36
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            9.359557366439607e-36
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2.661336513538503e-30,
+            0.006663348991423845
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.006663348991423845
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.006663348991423845
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            3.1198523359024e-36,
+            0.01332669798284769
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.01332669798284769
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.01332669798284769
+          ]
+        }
+      ]
+    },
+    {
+      "step": "COMMIT_CHANGED_REFERENCE",
+      "increment": 0,
+      "step_time": 0.0,
+      "total_time": 600.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661339.5,
+            -2.3283064365386963e-10
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -4.0745362639427185e-10
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661339.5,
+            -4.656612873077393e-10
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5322679.0,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -5322679.0,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661339.5,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661339.5,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "COMMIT_CHANGED_REFERENCE",
+      "increment": 1,
+      "step_time": 60.0,
+      "total_time": 660.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.5544120562520044e-35,
+            4.6632360252630505e-35
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            4.6632360252630505e-35
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            4.6632360252630505e-35
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2.661380712126094e-30,
+            0.006663490552455187
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.006663490552455187
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.006663490552455187
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.5544120562520044e-35,
+            0.013326981104910374
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.013326981104910374
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.013326981104910374
+          ]
+        }
+      ]
+    },
+    {
+      "step": "COMMIT_CHANGED_REFERENCE",
+      "increment": 1,
+      "step_time": 60.0,
+      "total_time": 660.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661396.25,
+            -0.0
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            2.9103830456733704e-10
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661396.25,
+            2.3283064365386963e-10
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5322792.5,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -5322792.5,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661396.25,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661396.25,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "REPLAY_FIXED30",
+      "increment": 0,
+      "step_time": 0.0,
+      "total_time": 660.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.5544120562520044e-35,
+            4.6632360252630505e-35
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            4.6632360252630505e-35
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            4.6632360252630505e-35
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2.661380712126094e-30,
+            0.006663490552455187
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.006663490552455187
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.006663490552455187
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.5544120562520044e-35,
+            0.013326981104910374
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.999999747378752e-06,
+            0.013326981104910374
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.013326981104910374
+          ]
+        }
+      ]
+    },
+    {
+      "step": "REPLAY_FIXED30",
+      "increment": 0,
+      "step_time": 0.0,
+      "total_time": 660.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661396.25,
+            -0.0
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            2.9103830456733704e-10
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661396.25,
+            2.3283064365386963e-10
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5322792.5,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -5322792.5,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661396.25,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661396.25,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "REPLAY_FIXED30",
+      "increment": 1,
+      "step_time": 30.0,
+      "total_time": 690.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            4.3514796988216324e-36,
+            -2.1201201833880984e-36
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.314759154221974e-06,
+            1.2476509924804338e-34
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            -2.0967806942649146e-36
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2.661644022860678e-30,
+            0.006663747131824493
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            9.41928919928614e-06,
+            0.006664170417934656
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.006664722692221403
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            4.5855127750052876e-36,
+            0.013327487744390965
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            8.948904905992094e-06,
+            0.013328008353710175
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.013330170884728432
+          ]
+        }
+      ]
+    },
+    {
+      "step": "REPLAY_FIXED30",
+      "increment": 1,
+      "step_time": 30.0,
+      "total_time": 690.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661567.5,
+            -200.26478576660156
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -379.9599914550781
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661804.5,
+            580.2247924804688
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5323296.5,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -5323603.0,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661871.25,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661327.75,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "step": "REPLAY_FIXED30",
+      "increment": 2,
+      "step_time": 60.0,
+      "total_time": 720.0,
+      "field": "U",
+      "components": [
+        "U1",
+        "U2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -9.6483210262488e-35,
+            4.8119969016582745e-35
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            8.629470357846003e-06,
+            1.4910203378401396e-34
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            4.816710932470434e-35
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2.662071338567089e-30,
+            0.006664237938821316
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            8.838540452416055e-06,
+            0.006665102671831846
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.006666189059615135
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.152608945179716e-34,
+            0.0133283706381917
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            7.897725481598172e-06,
+            0.013329615816473961
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.9999999494757503e-05,
+            0.013333736918866634
+          ]
+        }
+      ]
+    },
+    {
+      "step": "REPLAY_FIXED30",
+      "increment": 2,
+      "step_time": 60.0,
+      "total_time": 720.0,
+      "field": "RF",
+      "components": [
+        "RF1",
+        "RF2"
+      ],
+      "values": [
+        {
+          "node": 1,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2661835.5,
+            -448.646484375
+          ]
+        },
+        {
+          "node": 2,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -663.7637939453125
+          ]
+        },
+        {
+          "node": 3,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2662309.25,
+            1112.4102783203125
+          ]
+        },
+        {
+          "node": 4,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5323971.0,
+            0.0
+          ]
+        },
+        {
+          "node": 5,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 6,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -5324584.5,
+            0.0
+          ]
+        },
+        {
+          "node": 7,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2662461.5,
+            0.0
+          ]
+        },
+        {
+          "node": 8,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "node": 9,
+          "instance": "PART-1-1",
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -2661374.25,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

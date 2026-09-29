@@ -1,0 +1,76 @@
+{
+  "frozen_utc": "2026-09-28T09:27:52.798988+00:00",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "ABAQUS_CPUS": "1",
+    "DBG_AUDIT_MODE": "off",
+    "DBG_MECH_RHS_SIGN": "-1",
+    "DBG_R1B_PEQ_CAPREF": "1",
+    "DBG_R1B_PEQ_CAPREF_RAMP": "1",
+    "DBG_CAPRAMP_MODE": "constant",
+    "DBG_CAPRAMP_LAMBDA": "1.0",
+    "DBG_CAPRAMP_STATE_SEED": "1",
+    "DBG_CAPRAMP_STATE_SEED_FORCE": "0",
+    "DBG_CAPRAMP_FORCE_SCALE": "1.0",
+    "DBG_CAPRAMP_TANGENT_SCALE": "0.75",
+    "DBG_CAPRAMP_FORCE_SIGN": "1.0",
+    "DBG_CP179B2_TAN_RAMP": "0",
+    "DBG_MOBILITY_CONTINUITY": "1",
+    "DBG_MOBILITY_MIN_KINC": "999999",
+    "DBG_CP188A1_BENCHMARK_MODE": "0",
+    "DBG_FIELD_CAPACITY_REG": "0",
+    "DBG_P_CAPACITY_REG": "0",
+    "DBG_S_CAPACITY_REG": "0",
+    "DBG_FIELD_ANCHOR_REG": "0",
+    "DBG_P_ANCHOR_REG": "0",
+    "DBG_S_ANCHOR_REG": "0",
+    "DBG_REG_P_DIAG": "0",
+    "DBG_REG_S_DIAG": "0",
+    "DBG_CAPRAMP_WELLB_FORCE_REG": "0",
+    "DBG_PC_SLOPE_CAP_REG": "0",
+    "DBG_CAPRAMP_SN_JUMP_FILTER": "0",
+    "DBG_CAPRAMP_PC_FRONT_REG": "0",
+    "DBG_CAPRAMP_FRONT_JUMP_REG": "0",
+    "DBG_CAPRAMP_FRONT_TFILTER": "0",
+    "DBG_CAPRAMP_FRONT_RU_REG": "0",
+    "DBG_CAPRAMP_INVALID_MASK": "0",
+    "DBG_FRONT_PNEWDT": "0",
+    "DBG_MOBILITY_SPLIT_MODE": "0",
+    "DBG_MOBILITY_SAFE_OLD_INPUTS": "0",
+    "DBG_STATE_CSV": "0",
+    "DBG_LOC_ACTIVE": "0",
+    "DBG_RAW_SN_JUMP_REG": "0",
+    "DBG_SN_BOUNDS": "0"
+  },
+  "files": [
+    {
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP10\\I5\\src\\UEL_TWOPHASE_UPS_WP10I5_integratedDirectionalVerification.for",
+      "copied": "F:\\M005_E2_runtime_20260928\\G2\\uel.for",
+      "bytes": 446958,
+      "sha256": "dcd660846a5bb6498181b94f6f24d5b2d5294fd33d6b0d6c0914983e2b2a85ca"
+    },
+    {
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP10\\I5\\src\\ABA_PARAM.INC",
+      "copied": "F:\\M005_E2_runtime_20260928\\G2\\ABA_PARAM.INC",
+      "bytes": 60,
+      "sha256": "01cf621aee3a4e14fc47fa6f393418c5b681fd62614e678865ef2ca011874db0"
+    },
+    {
+      "source": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\G2\\panel.f90",
+      "copied": "F:\\M005_E2_runtime_20260928\\G2\\panel.f90",
+      "bytes": 5250,
+      "sha256": "4f06058ae47a9c4acba90276ab513357cbfb5c2dc1cc8ed226b024628300c0a0"
+    },
+    {
+      "source": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\G2\\build.cmd",
+      "copied": "F:\\M005_E2_runtime_20260928\\G2\\build.cmd",
+      "bytes": 418,
+      "sha256": "3eb83940d285e2cefb331aa742687db7e4a122edcea0ba32fe8a32cdbc5be688"
+    }
+  ],
+  "protocol_sha256": "24e1c87c5ce26223552ebc25b7336e979a0a8d1f05fa327d84b5b110a9983e53",
+  "diagnostics_sha256": "98fc5bfd43210a14eb87bb4a210941d85ca2929572bfc73982c3ffe2a0f4a401",
+  "driver_runner_sha256": "e1730a11ee3ffa0e5d556d932dc6a62f7553459c8024360ab715d39e2b57e19a",
+  "host_gate": "G1_INELIGIBLE_NOT_USED_AS_SCIENTIFIC_EVIDENCE"
+}

@@ -1,0 +1,123 @@
+{
+  "source_sha256": "b14017ef493cf2b9a4f1d7f4c7222e408704e241e4511b8c6d298b1e55aaa7bf",
+  "runs": {
+    "R01": {
+      "calls": 36,
+      "gauss_point_calls": 144,
+      "initializations": 16,
+      "fallback_changes": 48,
+      "step3_cache_mutations": 0,
+      "step3_write_branch_predicates_true": 0,
+      "step3_cache_range": [
+        23.39889267645776,
+        23.39889267645776
+      ],
+      "step3_old_reference_argument_range": [
+        232.6956172175705,
+        248.915247566998
+      ],
+      "native_observer_max_difference": 0,
+      "sta_same_as_E2": true,
+      "trace_sha256": "e59b6f46aa2123156003345c7bada5c10bdf73a2f1e5f567dfd8057db0b2f926",
+      "native_complete": true,
+      "rejected_step3_calls": 0
+    },
+    "R02": {
+      "calls": 44,
+      "gauss_point_calls": 176,
+      "initializations": 16,
+      "fallback_changes": 48,
+      "step3_cache_mutations": 0,
+      "step3_write_branch_predicates_true": 0,
+      "step3_cache_range": [
+        23.39889267645776,
+        23.39889267645776
+      ],
+      "step3_old_reference_argument_range": [
+        232.6956172175705,
+        248.915247566998
+      ],
+      "native_observer_max_difference": 0,
+      "sta_same_as_E2": true,
+      "trace_sha256": "bb11ea459c4246c73016355d157e48ea4aac72e2811f9c723b2a7b1000825089",
+      "native_complete": true,
+      "rejected_step3_calls": 8
+    }
+  },
+  "comparisons": [
+    {
+      "paths": [
+        "R01",
+        "R02"
+      ],
+      "shared_increment_entry_groups": 8,
+      "entry_keys": [
+        [
+          3.0,
+          1.0,
+          10287.0,
+          30.0,
+          690.0
+        ],
+        [
+          3.0,
+          1.0,
+          10288.0,
+          30.0,
+          690.0
+        ],
+        [
+          3.0,
+          1.0,
+          10289.0,
+          30.0,
+          690.0
+        ],
+        [
+          3.0,
+          1.0,
+          10290.0,
+          30.0,
+          690.0
+        ],
+        [
+          3.0,
+          2.0,
+          10287.0,
+          60.0,
+          720.0
+        ],
+        [
+          3.0,
+          2.0,
+          10288.0,
+          60.0,
+          720.0
+        ],
+        [
+          3.0,
+          2.0,
+          10289.0,
+          60.0,
+          720.0
+        ],
+        [
+          3.0,
+          2.0,
+          10290.0,
+          60.0,
+          720.0
+        ]
+      ],
+      "entry_state_maxdiff": 0.0,
+      "entry_scalar_comparisons": 1536,
+      "matched_step3_calls": 16,
+      "matched_outputs_maxdiff": {
+        "RHS": 0.0,
+        "J": 0.0,
+        "SVOUT": 0.0
+      }
+    }
+  ],
+  "fresh_trace_repeat": "NOT_EXECUTED; only one instrumented process per path in E3B"
+}

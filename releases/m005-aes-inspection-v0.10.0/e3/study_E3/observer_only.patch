@@ -1,0 +1,116 @@
+--- F:\Abaqus learning\code learning\M005_E2_EXECUTION_20260928\G1\inputs\C0_private.for
++++ C0_instrumented.for
+@@ -468,6 +468,8 @@
+ C --- Keep verbose debug output disabled unless the input deck explicitly
+ C --- enables it through integer properties.  Fixed-unit debug writes such as
+ C --- unit 98 can collide with Abaqus scratch/restart I/O in large models.
++      CALL E3_ENTRY(KSTEP,KINC,JELEM,LFLAGS(3),TIME,DTIME,
++     1 NDOFEL,U,DU,NSVARS,SVARS)
+       DEBUG_UEL = 0
+       IF (NJPROP .GE. 1 .AND. JPROPS(1) .EQ. 1) DEBUG_UEL = 1
+       DBG_MECH = .FALSE.
+@@ -2662,6 +2664,7 @@
+      1      PNEWDT = DBG_FRONT_PNEWDT_FACTOR
+       ENDIF
+ 
++      CALL E3_EXIT(NDOFEL,NSVARS,RHS,AMATRX,SVARS,PNEWDT)
+       RETURN
+       END
+ 
+@@ -7737,6 +7740,15 @@
+      1                 JELEM, MAXE_CAP
+             STOP
+          END IF
++         IF (CAP_REF_INIT(JELEM,IGP) .EQ. 1) THEN
++            CALL E3_CACHE(0,IGP,1,CAP_REF_EGP(JELEM,IGP),
++     1       CAP_REF_OLD,CAP_REF_FLAG,PW_OLD,PEQ_OLD,
++     2       SIGEFF_OLD,PEQ_GP,PW_GP)
++         ELSE
++            CALL E3_CACHE(0,IGP,0,0.0D0,
++     1       CAP_REF_OLD,CAP_REF_FLAG,PW_OLD,PEQ_OLD,
++     2       SIGEFF_OLD,PEQ_GP,PW_GP)
++         ENDIF
+          IF (CAP_REF_INIT(JELEM,IGP) .NE. 1) THEN
+             IF (CAP_REF_FLAG .GT. 0.5D0) THEN
+                CAP_REF_EGP(JELEM,IGP) = CAP_REF_OLD
+@@ -7745,6 +7757,9 @@
+             END IF
+             CAP_REF_INIT(JELEM,IGP) = 1
+          END IF
++         CALL E3_CACHE(1,IGP,CAP_REF_INIT(JELEM,IGP),
++     1    CAP_REF_EGP(JELEM,IGP),CAP_REF_OLD,CAP_REF_FLAG,
++     2    PW_OLD,PEQ_OLD,SIGEFF_OLD,PEQ_GP,PW_GP)
+          PEQ_REF = CAP_REF_EGP(JELEM,IGP)
+          PEQ_CAPREF = PEQ_GP - PEQ_REF
+          PEQ_USE = PEQ_CAPREF
+@@ -7772,6 +7787,9 @@
+                CAP_REF_FALLBACK_COUNT = CAP_REF_FALLBACK_COUNT + 1
+                CAP_REF_FALLBACK_THIS_CALL = .TRUE.
+             END IF
++            CALL E3_CACHE(2,IGP,CAP_REF_INIT(JELEM,IGP),
++     1       CAP_REF_EGP(JELEM,IGP),CAP_REF_OLD,CAP_REF_FLAG,
++     2       PW_OLD,PEQ_OLD,SIGEFF_OLD,PEQ_GP,PW_GP)
+             PEQ_RAMP_LAMBDA = 1.0D0
+             IF (DBG_CAPRAMP_MODE_TAG(1:8) .EQ. 'constant') THEN
+                PEQ_RAMP_LAMBDA = CAPRAMP_FIXED_LAMBDA
+@@ -10142,3 +10160,60 @@
+ 
+ 
+ 
++
++      SUBROUTINE E3_ENTRY(S,I,E,L,T,D,N,U,DU,M,H)
++      IMPLICIT NONE
++      INTEGER S,I,E,L,N,M,K
++      INTEGER EU,EC,ES,EI,EE,EL
++      DOUBLE PRECISION T(2),D,U(N),DU(N),H(M),ET(2),ED
++      COMMON /E3_OBS/ EU,EC,ES,EI,EE,EL,ET,ED
++      LOGICAL OPENED
++      SAVE OPENED
++      DATA OPENED /.FALSE./
++      IF (.NOT.OPENED) THEN
++         OPEN(NEWUNIT=EU,FILE='e3_trace.csv',STATUS='NEW')
++         EC=0
++         OPENED=.TRUE.
++      ENDIF
++      EC=EC+1
++      ES=S
++      EI=I
++      EE=E
++      EL=L
++      ET=T
++      ED=D
++      WRITE(EU,'(*(G0,:,","))') 'ENTRY',EC,S,I,E,L,T,D
++      DO K=1,N
++         WRITE(EU,'(*(G0,:,","))') 'U',EC,K,U(K),DU(K)
++      ENDDO
++      DO K=1,M
++         WRITE(EU,'(*(G0,:,","))') 'SVIN',EC,K,H(K)
++      ENDDO
++      END
++
++      SUBROUTINE E3_CACHE(P,G,INIT,C,OLD,F,PW,PEQ,SIG,Q,W)
++      IMPLICIT NONE
++      INTEGER P,G,INIT,EU,EC,ES,EI,EE,EL
++      DOUBLE PRECISION C,OLD,F,PW,PEQ,SIG(3),Q,W,ET(2),ED
++      COMMON /E3_OBS/ EU,EC,ES,EI,EE,EL,ET,ED
++      WRITE(EU,'(*(G0,:,","))') 'CACHE',EC,P,G,INIT,
++     1 C,OLD,F,PW,PEQ,SIG,Q,W
++      END
++
++      SUBROUTINE E3_EXIT(N,M,R,J,H,P)
++      IMPLICIT NONE
++      INTEGER N,M,K,B,EU,EC,ES,EI,EE,EL
++      DOUBLE PRECISION R(N),J(N,N),H(M),P,ET(2),ED
++      COMMON /E3_OBS/ EU,EC,ES,EI,EE,EL,ET,ED
++      WRITE(EU,'(*(G0,:,","))') 'EXIT',EC,P
++      DO K=1,N
++         WRITE(EU,'(*(G0,:,","))') 'RHS',EC,K,R(K)
++         DO B=1,N
++            WRITE(EU,'(*(G0,:,","))') 'J',EC,K,B,J(K,B)
++         ENDDO
++      ENDDO
++      DO K=1,M
++         WRITE(EU,'(*(G0,:,","))') 'SVOUT',EC,K,H(K)
++      ENDDO
++      FLUSH(EU)
++      END

@@ -1,0 +1,282 @@
+1
+
+   Abaqus 2026                                  Date 29-Sep-2026   Time 10:33:32
+[PUBLIC REDACTION: installation license-account identity omitted.]
+
+
+
+                         The Abaqus Software is a product of:
+
+                           Dassault Systemes Americas Corp.
+                           1301 Atwood Avenue, Suite 101W
+                              Johnston, RI 02919, USA
+ 
+
+
+                   The Abaqus Software is available only under license
+                   from Dassault Systemes or its subsidiary and may be
+                   used or reproduced only in accordance with the terms
+                   of such license.
+ 
+[PUBLIC REDACTION: machine name omitted.]
+                          you are authorized to run
+                          Abaqus/Standard until 31-Dec-2055
+
+[PUBLIC REDACTION: site identifier omitted.]
+
+
+ 
+                    For assistance or any other information you may
+                    obtain contact information for your local office
+                    from the world wide web at:
+
+                      https://www.3ds.com/products-services/simulia/services-support/locations/
+
+ 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+                *                                                         * 
+                *                   *****************                     * 
+                *                   *  N O T I C E  *                     * 
+                *                   *****************                     * 
+                *                                                         * 
+                *                                                         * 
+                *                       Abaqus 2026                       * 
+                *                                                         * 
+                *       BUILD ID: 2025_09_23-22.43.03 RELr428 206049      * 
+                *                                                         * 
+                *                                                         * 
+                *  Please make sure you are using                         * 
+                *  release Abaqus 2026 manuals                            * 
+                *  plus the notes accompanying this release.              * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+
+
+ 
+
+
+
+     PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   *******************************************************
+
+
+     END PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   ***********************************************************
+
+
+
+
+     OPTIONS BEING PROCESSED
+   ***************************
+
+
+  *heading
+          M005 E4 constructed J2 ownership/tangent study; not a historical defect                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+  *material, name=MAT
+  *elastic
+  *plastic
+  *solidsection, elset=BODY, material=MAT
+  *solidsection, elset=BODY, material=MAT
+  *boundary
+  *boundary, op=MOD
+  *boundary, op=MOD
+  *boundary, op=MOD
+  *boundary
+  *boundary, op=MOD
+  *output, field, frequency=1
+  *output, field, frequency=1
+  *output, field, frequency=1
+  *elementoutput
+  *elementoutput
+  *elementoutput
+  *output, field, frequency=1
+  *output, field, frequency=1
+  *output, field, frequency=1
+  *elementoutput
+  *elementoutput
+  *elementoutput
+  *output, field, frequency=1
+  *output, field, frequency=1
+  *output, field, frequency=1
+  *elementoutput
+  *elementoutput
+  *elementoutput
+  *step, name=LOAD1, nlgeom=NO, inc=100
+  *step, name=LOAD2, nlgeom=NO, inc=100
+  *step, name=LOAD3, nlgeom=NO, inc=100
+  *step, name=LOAD1, nlgeom=NO, inc=100
+  *output, field, frequency=1
+  *step, name=LOAD2, nlgeom=NO, inc=100
+  *output, field, frequency=1
+  *step, name=LOAD3, nlgeom=NO, inc=100
+  *output, field, frequency=1
+  *step, name=LOAD1, nlgeom=NO, inc=100
+  *step, name=LOAD2, nlgeom=NO, inc=100
+  *step, name=LOAD3, nlgeom=NO, inc=100
+  *step, name=LOAD1, nlgeom=NO, inc=100
+  *static
+  *boundary, op=MOD
+  *output, field, frequency=1
+  *nodeoutput
+  *elementoutput
+  *endstep
+  *step, name=LOAD2, nlgeom=NO, inc=100
+  *static
+  *boundary, op=MOD
+  *output, field, frequency=1
+  *nodeoutput
+  *elementoutput
+  *endstep
+  *step, name=LOAD3, nlgeom=NO, inc=100
+  *static
+  *boundary, op=MOD
+  *output, field, frequency=1
+  *nodeoutput
+  *elementoutput
+  *endstep
+  *boundary
+  *step, name=LOAD1, nlgeom=NO, inc=100
+  *static
+  *boundary, op=MOD
+  *endstep
+  *step, name=LOAD2, nlgeom=NO, inc=100
+  *static
+  *boundary, op=MOD
+  *endstep
+  *step, name=LOAD3, nlgeom=NO, inc=100
+  *static
+  *boundary, op=MOD
+  *endstep
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 2 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+ ***NOTE: DUE TO AN INPUT ERROR THE ANALYSIS PRE-PROCESSOR HAS BEEN UNABLE TO 
+          INTERPRET SOME DATA.  SUBSEQUENT ERRORS MAY BE CAUSED BY THIS OMISSION
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 4 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 6 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 8 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: 4 nodes have dof on which velocity/displacement/acceleration/base 
+           motion etc. constraints are specified simultaneously. The nodes have 
+           been identified in node set ErrNodeBCRedundantDof.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 2 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 4 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 6 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 8 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: 4 nodes have dof on which velocity/displacement/acceleration/base 
+           motion etc. constraints are specified simultaneously. The nodes have 
+           been identified in node set ErrNodeBCRedundantDof.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 2 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 4 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 6 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: TWO BOUNDARY CONDITIONS WITH CONFLICTING DISPLACEMENTS HAVE BEEN 
+           IDENTIFIED FOR NODE 8 DOF 1. THIS SITUATION MAY ALSO OCCUR WHEN 
+           BOUNDARY CONDITIONS HAVE BEEN DEFINED FOR A NODE SET CONTAINING THIS 
+           NODE AND LATER RE-DEFINED USING THE NODE LABEL INSTEAD. IF THIS IS 
+           THE CASE, PLEASE MAKE THE DEFINITIONS CONSISTENT BY USING EITHER THE 
+           NODE SET OR NODE LABEL.
+
+ ***ERROR: 4 nodes have dof on which velocity/displacement/acceleration/base 
+           motion etc. constraints are specified simultaneously. The nodes have 
+           been identified in node set ErrNodeBCRedundantDof.
+
+
+
+                            P R O B L E M   S I Z E
+
+
+          NUMBER OF ELEMENTS IS                                     1
+          NUMBER OF NODES IS                                        8
+          NUMBER OF NODES DEFINED BY THE USER                       8
+          TOTAL NUMBER OF VARIABLES IN THE MODEL                   24
+          (DEGREES OF FREEDOM PLUS MAX NO. OF ANY LAGRANGE MULTIPLIER
+           VARIABLES. INCLUDE *PRINT,SOLVE=YES TO GET THE ACTUAL NUMBER.)
+
+
+
+
+
+          THE PROGRAM HAS DISCOVERED    15 FATAL ERRORS
+
+               ** EXECUTION IS TERMINATED **
+
+
+
+                              END OF USER INPUT PROCESSING
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =       1.E-01
+       SYSTEM TIME (SEC)    = ************
+       TOTAL CPU TIME (SEC) =       1.E-01
+       WALLCLOCK TIME (SEC) =            0

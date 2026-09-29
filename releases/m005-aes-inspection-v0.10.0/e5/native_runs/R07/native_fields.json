@@ -1,0 +1,6570 @@
+[
+  {
+    "step": "LOAD1",
+    "time": 0.0,
+    "increment": 0,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -0.0,
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -0.0,
+            -0.0
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD1",
+    "time": 1.0,
+    "increment": 1,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            8.757017937936588e-15,
+            6.020449726452286e-15,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            3.119687396867937e-14,
+            2.243985772480868e-14,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            8.757017937936588e-15,
+            -7.662390483936278e-15,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            3.119687396867937e-14,
+            -2.627105211974387e-14,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -4.925822272451976e-15,
+            6.020449726452286e-15,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -1.9703289089807903e-14,
+            2.243985772480868e-14,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -4.925822272451976e-15,
+            -7.115076756936123e-15,
+            -1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -1.9703289089807903e-14,
+            -3.064956193574511e-14,
+            0.0
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            1.0842021724855044e-19,
+            7.453889935837843e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            3.8624702394796095e-19,
+            2.778268066994105e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.7269449679189215e-20,
+            -3.7269449679189215e-20,
+            1.0842021724855044e-19,
+            -9.486769009248164e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.7269449679189215e-20,
+            -3.7269449679189215e-20,
+            3.8624702394796095e-19,
+            -3.2526065174565133e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.049318610115481e-20,
+            -3.049318610115481e-20,
+            -6.098637220230962e-20,
+            7.453889935837843e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.049318610115481e-20,
+            -3.049318610115481e-20,
+            -2.439454888092385e-19,
+            2.778268066994105e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -6.098637220230962e-20,
+            -8.809142651444724e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -2.439454888092385e-19,
+            -3.7947076036992655e-19,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            -1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            -1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            -10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            -10.714285850524902,
+            10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -10.714285850524902,
+            10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            10.714285850524902,
+            10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            10.714285850524902,
+            10.714285850524902
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD2",
+    "time": 0.0,
+    "increment": 0,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            8.757017937936588e-15,
+            6.020449726452286e-15,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            3.119687396867937e-14,
+            2.243985772480868e-14,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            8.757017937936588e-15,
+            -7.662390483936278e-15,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            3.119687396867937e-14,
+            -2.627105211974387e-14,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -4.925822272451976e-15,
+            6.020449726452286e-15,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -1.9703289089807903e-14,
+            2.243985772480868e-14,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -4.925822272451976e-15,
+            -7.115076756936123e-15,
+            -1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            100.0,
+            42.85714340209961,
+            42.85714340209961,
+            -1.9703289089807903e-14,
+            -3.064956193574511e-14,
+            0.0
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            1.0842021724855044e-19,
+            7.453889935837843e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            3.8624702394796095e-19,
+            2.778268066994105e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.7269449679189215e-20,
+            -3.7269449679189215e-20,
+            1.0842021724855044e-19,
+            -9.486769009248164e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.7269449679189215e-20,
+            -3.7269449679189215e-20,
+            3.8624702394796095e-19,
+            -3.2526065174565133e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.049318610115481e-20,
+            -3.049318610115481e-20,
+            -6.098637220230962e-20,
+            7.453889935837843e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -3.049318610115481e-20,
+            -3.049318610115481e-20,
+            -2.439454888092385e-19,
+            2.778268066994105e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -6.098637220230962e-20,
+            -8.809142651444724e-20,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -2.439454888092385e-19,
+            -3.7947076036992655e-19,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            -1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -1.0714285907169744e-35,
+            1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            2.500000116752755e-35,
+            -1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0003537414886523038,
+            -1.0714285907169744e-35,
+            -1.0714285907169744e-35
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            -10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            10.714285850524902,
+            -10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            -10.714285850524902,
+            10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -10.714285850524902,
+            10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -25.0,
+            10.714285850524902,
+            10.714285850524902
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            10.714285850524902,
+            10.714285850524902
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD2",
+    "time": 0.5,
+    "increment": 1,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            7.594561779586048e-14,
+            7.035250339107804e-14,
+            -2.802596928649634e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            3.000114805022658e-13,
+            2.522718091282211e-13,
+            4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            7.594561779586048e-14,
+            -4.703338480943793e-14,
+            -4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            3.000114805022658e-13,
+            -1.8632580829798517e-13,
+            4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            -4.139787132344773e-14,
+            7.035250339107804e-14,
+            -2.802596928649634e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            -1.4807744602978595e-13,
+            2.522718091282211e-13,
+            4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            -4.139787132344773e-14,
+            -5.337518147190308e-14,
+            -4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            500.0,
+            376.55181884765625,
+            376.55181884765625,
+            -1.4807744602978595e-13,
+            -2.0598671694131016e-13,
+            4.203895392974451e-45
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            6.606856988583543e-19,
+            6.606856988583543e-19,
+            1.3823577699190182e-18,
+            1.212951180468158e-18,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            6.606856988583543e-19,
+            6.606856988583543e-19,
+            5.265156800132731e-18,
+            4.397795062144327e-18,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            -5.251604272976662e-19,
+            -5.251604272976662e-19,
+            1.3823577699190182e-18,
+            -9.622294280808852e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            -5.251604272976662e-19,
+            -5.251604272976662e-19,
+            5.265156800132731e-18,
+            -3.577867169202165e-18,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            -4.2351647362715017e-19,
+            -4.2351647362715017e-19,
+            -8.199278929421627e-19,
+            1.212951180468158e-18,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            -4.2351647362715017e-19,
+            -4.2351647362715017e-19,
+            -3.06287113727155e-18,
+            4.397795062144327e-18,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            2.981555974335137e-19,
+            2.981555974335137e-19,
+            -8.199278929421627e-19,
+            -1.009663273127126e-18,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            2.981555974335137e-19,
+            2.981555974335137e-19,
+            -3.06287113727155e-18,
+            -3.848917712323541e-18,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.4368702262968012e-34,
+            6.158015419549677e-35,
+            6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            6.158015419549677e-35,
+            6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.4368702262968012e-34,
+            -6.158015419549677e-35,
+            6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            -6.158015419549677e-35,
+            6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.4368702262968012e-34,
+            6.158015419549677e-35,
+            -6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            6.158015419549677e-35,
+            -6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            1.4368702262968012e-34,
+            -6.158015419549677e-35,
+            -6.158015419549677e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0023868640419095755,
+            -6.158015419549677e-35,
+            -6.158015419549677e-35
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -125.0,
+            -94.13795471191406,
+            -94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -94.13795471191406,
+            -94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -125.0,
+            94.13795471191406,
+            -94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            94.13795471191406,
+            -94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -125.0,
+            -94.13795471191406,
+            94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -94.13795471191406,
+            94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -125.0,
+            94.13795471191406,
+            94.13795471191406
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            94.13795471191406,
+            94.13795471191406
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0005408870056271553
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.420786650667815e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.5507290394356915e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.420786650667815e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.5507290394356915e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.073828230159369e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.2295312920637475e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.073828230159369e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.2295312920637475e-18
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 3.4192019852944e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.2744298285325133e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.799113374436876e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.2709761426799513e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 3.4192019852944e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.2744298285325133e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.488276994815348e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.2986060430907538e-18
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0010817740112543106
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD2",
+    "time": 1.0,
+    "increment": 2,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            -4.145396184521491e-16,
+            -1.1860746556451897e-14,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2092976732567661e-14,
+            -5.187124398086697e-14,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            -4.145396184521491e-16,
+            6.907413924422522e-16,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2092976732567661e-14,
+            1.4571656869414445e-14,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2162856950716141e-14,
+            -1.1860746556451897e-14,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            5.935531200654959e-14,
+            -5.187124398086697e-14,
+            -1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2162856950716141e-14,
+            -5.091433519024426e-16,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            5.935531200654959e-14,
+            -8.148189290175037e-15,
+            -0.0
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            9.147955830346444e-20,
+            9.147955830346444e-20,
+            4.336808689942018e-19,
+            1.0164395367051604e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            9.147955830346444e-20,
+            9.147955830346444e-20,
+            1.7957098481791167e-18,
+            2.236166980751353e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -1.5924219408380846e-19,
+            -1.5924219408380846e-19,
+            4.336808689942018e-19,
+            -3.6591823321385775e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -1.5924219408380846e-19,
+            -1.5924219408380846e-19,
+            1.7957098481791167e-18,
+            -9.75781955236954e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            -6.098637220230962e-20,
+            1.0164395367051604e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            -2.710505431213761e-20,
+            2.236166980751353e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -6.098637220230962e-20,
+            -3.5914196963582334e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -2.710505431213761e-20,
+            -1.463672932855431e-18,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            -6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            -6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            -162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            -162.20205688476562,
+            162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -162.20205688476562,
+            162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            162.20205688476562,
+            162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            162.20205688476562,
+            162.20205688476562
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.744702726212845e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.1561929419669133e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.5283828468149814e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.3627906057339231e-18
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD3",
+    "time": 0.0,
+    "increment": 0,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            -4.145396184521491e-16,
+            -1.1860746556451897e-14,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2092976732567661e-14,
+            -5.187124398086697e-14,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            -4.145396184521491e-16,
+            6.907413924422522e-16,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2092976732567661e-14,
+            1.4571656869414445e-14,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2162856950716141e-14,
+            -1.1860746556451897e-14,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            5.935531200654959e-14,
+            -5.187124398086697e-14,
+            -1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            1.2162856950716141e-14,
+            -5.091433519024426e-16,
+            1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            902.3030395507812,
+            648.8082275390625,
+            648.8082275390625,
+            5.935531200654959e-14,
+            -8.148189290175037e-15,
+            -0.0
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            9.147955830346444e-20,
+            9.147955830346444e-20,
+            4.336808689942018e-19,
+            1.0164395367051604e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            9.147955830346444e-20,
+            9.147955830346444e-20,
+            1.7957098481791167e-18,
+            2.236166980751353e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -1.5924219408380846e-19,
+            -1.5924219408380846e-19,
+            4.336808689942018e-19,
+            -3.6591823321385775e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -1.5924219408380846e-19,
+            -1.5924219408380846e-19,
+            1.7957098481791167e-18,
+            -9.75781955236954e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            -6.098637220230962e-20,
+            1.0164395367051604e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            -2.710505431213761e-20,
+            2.236166980751353e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -6.098637220230962e-20,
+            -3.5914196963582334e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            2.710505431213761e-20,
+            2.710505431213761e-20,
+            -2.710505431213761e-20,
+            -1.463672932855431e-18,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            -6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            6.530680419127699e-37,
+            -6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            -6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            -6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.523825490918531e-36,
+            6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.004190322943031788,
+            6.530680419127699e-37,
+            6.530680419127699e-37
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            -162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            162.20205688476562,
+            -162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            -162.20205688476562,
+            162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -162.20205688476562,
+            162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -225.5757598876953,
+            162.20205688476562,
+            162.20205688476562
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            162.20205688476562,
+            162.20205688476562
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.744702726212845e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.1561929419669133e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.5283828468149814e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.3627906057339231e-18
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD3",
+    "time": 0.5,
+    "increment": 1,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            -3.872649203813354e-14,
+            -2.3901645162323522e-14,
+            2.802596928649634e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            -1.3677631889499192e-13,
+            -1.0003484179248526e-13,
+            -2.802596928649634e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            -3.872649203813354e-14,
+            6.63683721153184e-14,
+            2.802596928649634e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            -1.3677631889499192e-13,
+            2.422541063151068e-13,
+            -1.401298464324817e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            5.1569435977364894e-14,
+            -2.3901645162323522e-14,
+            4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            1.99467599013535e-13,
+            -1.0003484179248526e-13,
+            -2.802596928649634e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            5.1569435977364894e-14,
+            6.954699538702994e-14,
+            7.006492321624085e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            475.0,
+            465.6783752441406,
+            465.6783752441406,
+            1.99467599013535e-13,
+            2.3704830958391765e-13,
+            0.0
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            -4.0657581468206416e-20,
+            -4.743384504624082e-20,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            3.7269449679189215e-20,
+            3.7269449679189215e-20,
+            -4.743384504624082e-20,
+            -3.7269449679189215e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            1.5924219408380846e-19,
+            1.5924219408380846e-19,
+            -4.0657581468206416e-20,
+            4.472333961502706e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            1.5924219408380846e-19,
+            1.5924219408380846e-19,
+            -4.743384504624082e-20,
+            1.8431436932253575e-18,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            1.3891340334970526e-19,
+            1.3891340334970526e-19,
+            4.2690460541616737e-19,
+            -4.743384504624082e-20,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            1.3891340334970526e-19,
+            1.3891340334970526e-19,
+            1.7076184216646695e-18,
+            -3.7269449679189215e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            -2.981555974335137e-19,
+            -2.981555974335137e-19,
+            4.2690460541616737e-19,
+            5.082197683525802e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            -2.981555974335137e-19,
+            -2.981555974335137e-19,
+            1.7076184216646695e-18,
+            1.5720931501039814e-18,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.0682575827811204e-34,
+            -4.578246578357712e-35,
+            -4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            -4.578246578357712e-35,
+            -4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.0682575827811204e-34,
+            4.578246578357712e-35,
+            -4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            4.578246578357712e-35,
+            -4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.0682575827811204e-34,
+            -4.578246578357712e-35,
+            4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            -4.578246578357712e-35,
+            4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -1.0682575827811204e-34,
+            4.578246578357712e-35,
+            4.578246578357712e-35
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0026787747628986835,
+            4.578246578357712e-35,
+            4.578246578357712e-35
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -118.75,
+            -116.41959381103516,
+            -116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -116.41959381103516,
+            -116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -118.75,
+            116.41959381103516,
+            -116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            116.41959381103516,
+            -116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -118.75,
+            -116.41959381103516,
+            116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -116.41959381103516,
+            116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -118.75,
+            116.41959381103516,
+            116.41959381103516
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            116.41959381103516,
+            116.41959381103516
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.744702726212845e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.1561929419669133e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.5283828468149814e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.3627906057339231e-18
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ]
+    }
+  },
+  {
+    "step": "LOAD3",
+    "time": 1.0,
+    "increment": 2,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            -4.793048587420443e-15,
+            -3.1037288302735453e-15,
+            -4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            3.335959429905783e-15,
+            -1.2464665801251162e-14,
+            7.006492321624085e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            -4.793048587420443e-15,
+            6.907413924422522e-16,
+            -5.605193857299268e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            3.335959429905783e-15,
+            -2.0456413188266014e-14,
+            4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            -5.351178078124089e-15,
+            -3.1037288302735453e-15,
+            -4.203895392974451e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            -1.943810382632979e-15,
+            -1.2464665801251162e-14,
+            5.605193857299268e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            -5.351178078124089e-15,
+            -4.8876520032333816e-15,
+            -5.605193857299268e-45
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            50.0,
+            283.5355224609375,
+            283.5355224609375,
+            -1.943810382632979e-15,
+            -3.441924140991891e-14,
+            5.605193857299268e-45
+          ]
+        }
+      ],
+      "E": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            1.5924219408380846e-19,
+            1.5924219408380846e-19,
+            3.7947076036992655e-19,
+            2.1006417091906648e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            1.5924219408380846e-19,
+            1.5924219408380846e-19,
+            1.6872896309305663e-18,
+            7.115076756936123e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            -2.337810934421869e-19,
+            -2.337810934421869e-19,
+            3.7947076036992655e-19,
+            -3.6591823321385775e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            -2.337810934421869e-19,
+            -2.337810934421869e-19,
+            1.6872896309305663e-18,
+            -1.4094628242311558e-18,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            -1.6940658945086007e-20,
+            -1.6940658945086007e-20,
+            -2.778268066994105e-19,
+            2.1006417091906648e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            -1.6940658945086007e-20,
+            -1.6940658945086007e-20,
+            -7.860465750519907e-19,
+            7.115076756936123e-19,
+            0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            1.8973538018496328e-19,
+            1.8973538018496328e-19,
+            -2.778268066994105e-19,
+            -4.1335207826009857e-19,
+            -0.0
+          ]
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            1.8973538018496328e-19,
+            1.8973538018496328e-19,
+            -7.860465750519907e-19,
+            -1.7889335846010823e-18,
+            0.0
+          ]
+        }
+      ],
+      "U": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5.757526883382353e-37,
+            2.467511489419901e-37,
+            2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            2.467511489419901e-37,
+            2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5.757526883382353e-37,
+            -2.467511489419901e-37,
+            2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            -2.467511489419901e-37,
+            2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5.757526883382353e-37,
+            2.467511489419901e-37,
+            -2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            2.467511489419901e-37,
+            -2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            5.757526883382353e-37,
+            -2.467511489419901e-37,
+            -2.467511489419901e-37
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.00117537344340235,
+            -2.467511489419901e-37,
+            -2.467511489419901e-37
+          ]
+        }
+      ],
+      "RF": [
+        {
+          "element": null,
+          "node": 1,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -12.5,
+            -70.88388061523438,
+            -70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 2,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -70.88388061523438,
+            -70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 3,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -12.5,
+            70.88388061523438,
+            -70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 4,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            70.88388061523438,
+            -70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 5,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -12.5,
+            -70.88388061523438,
+            70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 6,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            -70.88388061523438,
+            70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 7,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            -12.5,
+            70.88388061523438,
+            70.88388061523438
+          ]
+        },
+        {
+          "element": null,
+          "node": 8,
+          "ip": null,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            0.0,
+            70.88388061523438,
+            70.88388061523438
+          ]
+        }
+      ],
+      "SDV1": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ],
+      "SDV2": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV3": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0008736898889765143
+        }
+      ],
+      "SDV4": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 4.388132662011519e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 1.6459872621748748e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -2.1157412450379668e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -7.619803755152198e-19
+        }
+      ],
+      "SDV5": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.744702726212845e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.1561929419669133e-18
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 2.484912857149178e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 8.658321259394281e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -3.5283828468149814e-19
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": -1.3627906057339231e-18
+        }
+      ],
+      "SDV6": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": -0.0
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0
+        }
+      ],
+      "SDV7": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 2,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 3,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 4,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 5,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 6,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 7,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        },
+        {
+          "element": 1,
+          "node": null,
+          "ip": 8,
+          "precision": "SINGLE_PRECISION",
+          "data": 0.0017473797779530287
+        }
+      ]
+    }
+  }
+]

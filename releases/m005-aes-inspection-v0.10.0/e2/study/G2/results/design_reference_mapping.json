@@ -1,0 +1,72 @@
+[
+  {
+    "record_id": "c68c49c5c59d044f",
+    "state": 1,
+    "scenario": 1
+  },
+  {
+    "record_id": "77883d2e048b00ab",
+    "state": 1,
+    "scenario": 2
+  },
+  {
+    "record_id": "b48284dda4d16150",
+    "state": 1,
+    "scenario": 3
+  },
+  {
+    "record_id": "bd59012e24038db9",
+    "state": 1,
+    "scenario": 4
+  },
+  {
+    "record_id": "afcd73660c2ef86a",
+    "state": 1,
+    "scenario": 5
+  },
+  {
+    "record_id": "7cafbf0fab99dfb2",
+    "state": 1,
+    "scenario": 6
+  },
+  {
+    "record_id": "c219255f89b29fe1",
+    "state": 1,
+    "scenario": 7
+  },
+  {
+    "record_id": "3ebd4ac44e8727ef",
+    "state": 2,
+    "scenario": 1
+  },
+  {
+    "record_id": "09101868853e43f7",
+    "state": 2,
+    "scenario": 2
+  },
+  {
+    "record_id": "eec5dee3a5ef111c",
+    "state": 2,
+    "scenario": 3
+  },
+  {
+    "record_id": "d3acdddb6c64362b",
+    "state": 2,
+    "scenario": 4
+  },
+  {
+    "record_id": "d3b5513ca27103e6",
+    "state": 2,
+    "scenario": 5
+  },
+  {
+    "record_id": "504daadfd514b438",
+    "state": 2,
+    "scenario": 6
+  },
+  {
+    "record_id": "5a9d1bd16689dd79",
+    "state": 2,
+    "scenario": 7
+  }
+]

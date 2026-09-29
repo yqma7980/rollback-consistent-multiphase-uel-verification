@@ -1,0 +1,10 @@
+{
+  "row": "D02",
+  "classification": "DATACHECK_COMPLETE",
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 42.70400000002701,
+  "finished_utc": "2026-09-28T09:12:11.150823+00:00",
+  "sta_rows": [],
+  "remaining_solver_processes": []
+}

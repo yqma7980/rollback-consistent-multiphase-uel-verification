@@ -1,0 +1,102 @@
+[
+  {
+    "path": "abaqus_console.log",
+    "bytes": 7823,
+    "sha256": "51be9339e7f580ab37c75f3c416c37befcf78868f734efc2a01939fadda50293"
+  },
+  {
+    "path": "e4.com",
+    "bytes": 3605,
+    "sha256": "d10fc7b917f7b386e2d2cf86386806c1c670e31e9d78e709165435670b4f82a5"
+  },
+  {
+    "path": "e4.dat",
+    "bytes": 18806,
+    "sha256": "e4090d4a8142243dd1b756009d31c6423df3497dada727ae8b05d0241bc97cd9"
+  },
+  {
+    "path": "e4.msg",
+    "bytes": 22299,
+    "sha256": "1d7f8921093237860883a758674b90c53712a8fb09478b62d4c443cb3c9627fa"
+  },
+  {
+    "path": "e4.odb",
+    "bytes": 300784,
+    "sha256": "7ff7d32951a158913ad560b7acc9085007e5b0467a64ef82366936bd588408fa"
+  },
+  {
+    "path": "e4.prt",
+    "bytes": 171,
+    "sha256": "c4d3038f1b9f0ae823fc939d0f1cd9e47ba7cd00fb755cf39487b851a1187fa6"
+  },
+  {
+    "path": "e4.sta",
+    "bytes": 715,
+    "sha256": "39be0db70b9d2ab3de52511f61c60a974827a92fd1dcfec836ffe6a912804b05"
+  },
+  {
+    "path": "extract.cmd",
+    "bytes": 134,
+    "sha256": "0594a1886ad4eaad00f8f0d69bf14ac8600b67a70dd52c2580a7a51e2f81c368"
+  },
+  {
+    "path": "extract.log",
+    "bytes": 6264,
+    "sha256": "30998c1806c279286f2a46124994745e4f611ded445a2efd6c752759012a81e4"
+  },
+  {
+    "path": "extract.log.pid.json",
+    "bytes": 145,
+    "sha256": "097a290bcbeee530e5b20a70ce9e9747edc36448684c6d7497bc5c8648b48f8b"
+  },
+  {
+    "path": "extract_odb.py",
+    "bytes": 1023,
+    "sha256": "5387a0b18434a69b7668130983faaa611e827d3edb18877cce92323626036e23"
+  },
+  {
+    "path": "launch.cmd",
+    "bytes": 667,
+    "sha256": "c3f175741fdad6ff6d317d4b87cec6fcc72fa2babc2744aab9fb5dddc9eb644b"
+  },
+  {
+    "path": "launcher.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "launcher.log.pid.json",
+    "bytes": 143,
+    "sha256": "0e049e0016aa82b8740f18bfd0741660104300eb4909628476838b15848b6c60"
+  },
+  {
+    "path": "model.inp",
+    "bytes": 1703,
+    "sha256": "83e814b927db9e6111a48ddde3c10feeeb36fd0fd17fe6e643b98de36461b626"
+  },
+  {
+    "path": "native_fields.json",
+    "bytes": 258,
+    "sha256": "d403f673ea2e9b13d1e008fddca0fa9790c5ffc9b38c5dfa72bb67c8fe3bffea"
+  },
+  {
+    "path": "oneapi.log",
+    "bytes": 480,
+    "sha256": "a039f44fa216ad6b60679dd09f59d2eac70f737700df1e620876179c2f6e6e6e"
+  },
+  {
+    "path": "run_config.json",
+    "bytes": 1661,
+    "sha256": "32c40c1726a35312d1a1dcf9c4956dab747590c6c67f6edbc5760365d611339b"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 655,
+    "sha256": "b4f8a2c65cd92003d459527d2847bf759ec01137193965ccc5a0ecb37430366d"
+  },
+  {
+    "path": "vcvars.log",
+    "bytes": 298,
+    "sha256": "6c347f86bdb607585c154f79d3bcd32a31630307af9e67d55c077531c915630c"
+  }
+]

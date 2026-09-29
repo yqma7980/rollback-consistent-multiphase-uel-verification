@@ -1,0 +1,44 @@
+*Heading
+WP08b P1 deterministic Step-3 cutback to registered 30 s path
+*Include, Input=wp08b_patch_model.inc
+*Step, Name=INITIALIZE_BASE, Nlgeom=NO, Inc=1
+*Static
+600.0, 600.0, 600.0, 600.0
+*Boundary, Op=NEW
+LEFT, 1, 1, 0.0
+RIGHT, 1, 1, 2.0E-5
+BOTTOM, 2, 2, 0.0
+ALLNODES, 8, 8, 1.0E7
+ALLNODES, 14, 14, 0.10
+*Output, Field, Frequency=1
+*Node Output, Nset=ALLNODES
+U, RF
+*End Step
+*Step, Name=COMMIT_CHANGED_REFERENCE, Nlgeom=NO, Inc=1
+*Static
+60.0, 60.0, 60.0, 60.0
+*Boundary, Op=NEW
+LEFT, 1, 1, 0.0
+RIGHT, 1, 1, 2.0E-5
+BOTTOM, 2, 2, 0.0
+ALLNODES, 8, 8, 1.0E7
+ALLNODES, 14, 14, 0.20
+*Output, Field, Frequency=1
+*Node Output, Nset=ALLNODES
+U, RF
+*End Step
+*Step, Name=REPLAY_CUTBACK, Nlgeom=NO, Inc=8
+*Static
+60.0, 60.0, 30.0, 60.0
+*Boundary, Op=NEW
+LEFT, 1, 1, 0.0
+RIGHT, 1, 1, 2.0E-5
+BOTTOM, 2, 2, 0.0
+LEFT, 8, 8, 1.0E7
+RIGHT, 8, 8, 1.001E7
+LEFT, 14, 14, 0.20
+RIGHT, 14, 14, 0.21
+*Output, Field, Frequency=1
+*Node Output, Nset=ALLNODES
+U, RF
+*End Step

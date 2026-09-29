@@ -1,0 +1,78 @@
+{
+  "runtime_branch_activation": true,
+  "observer_comparisons": [
+    {
+      "short": "S01",
+      "formal": "R03",
+      "field": "U",
+      "max_abs_difference": 0.0
+    },
+    {
+      "short": "S01",
+      "formal": "R03",
+      "field": "RF",
+      "max_abs_difference": 0.0
+    },
+    {
+      "short": "S02",
+      "formal": "R04",
+      "field": "U",
+      "max_abs_difference": 0.0
+    },
+    {
+      "short": "S02",
+      "formal": "R04",
+      "field": "RF",
+      "max_abs_difference": 0.0
+    }
+  ],
+  "observer_observed_fields_exact": true,
+  "records_per_run": {
+    "R01": 64,
+    "R02": 64,
+    "R03": 96,
+    "R04": 96,
+    "R05": 64,
+    "R06": 64,
+    "R07": 96,
+    "R08": 96
+  },
+  "reference_range_by_run": {
+    "R01": [
+      23.3988926764578,
+      23.3988926764578
+    ],
+    "R02": [
+      0.0,
+      0.0
+    ],
+    "R03": [
+      23.3988926764578,
+      23.3988926764578
+    ],
+    "R04": [
+      0.0,
+      0.0
+    ],
+    "R05": [
+      23.3988926764578,
+      23.3988926764578
+    ],
+    "R06": [
+      0.0,
+      0.0
+    ],
+    "R07": [
+      23.3988926764578,
+      23.3988926764578
+    ],
+    "R08": [
+      0.0,
+      0.0
+    ]
+  },
+  "full_accepted_state_observation": false,
+  "two_short_checks": 2,
+  "formal_runs": 8,
+  "attribution": "No rejection-induced residual contamination is established by a cross-version difference alone."
+}

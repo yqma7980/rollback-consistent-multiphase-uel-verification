@@ -1,0 +1,10 @@
+{
+  "id": "S01",
+  "deck": "BUILTIN",
+  "native_complete": false,
+  "exit_code": 1,
+  "timeout": false,
+  "wall_seconds": 25.780999999959022,
+  "sta_rows": [],
+  "remaining_processes": []
+}

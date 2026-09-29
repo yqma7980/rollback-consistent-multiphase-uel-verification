@@ -1,6 +1,23 @@
 # Rollback-consistent multiphase UEL verification
 
-This repository is the public reproducibility artifact for the manuscript:
+## Current inspection release
+
+The additional E2-E5 records supporting **State-conditioned residual-Jacobian
+verification for rollback-sensitive nonlinear finite-element implementations**
+are in [m005-aes-inspection-v0.10.0](https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification/releases/tag/m005-aes-inspection-v0.10.0).
+Read the [release README](releases/m005-aes-inspection-v0.10.0/README.md) for
+file roles, negative evidence, original/public hashes, redactions and exclusions.
+The release supports inspection, not complete cross-machine solver reproduction.
+It has no new Zenodo DOI. The DOI below identifies only historical v0.8.2.
+
+Earlier v0.9.0 records are retained unchanged. The root `MANIFEST_SHA256.csv`
+and figure-building instructions below describe the historical v0.8.2 artifact,
+not this updated README or the later release directories. Each later release
+has its own manifest. Historical manuscript files are not the current E5 paper.
+
+## Historical artifact description (v0.8.2)
+
+The historical artifact supported the manuscript:
 
 "State-conditioned residual-Jacobian verification of a multiphase
 poromechanics user element"
@@ -11,7 +28,7 @@ The archived Zenodo record retains its original artifact title,
 The manuscript title was revised during development; the archived scientific
 evidence and DOI remain unchanged.
 
-Current manuscript version: v1.9. The manuscript and figure files in this
+Historical manuscript version at the preceding update: v1.9. The manuscript and figure files in this
 repository's v0.8.2 artifact retain their historical version and should not
 be mistaken for the v1.9 submission files.
 

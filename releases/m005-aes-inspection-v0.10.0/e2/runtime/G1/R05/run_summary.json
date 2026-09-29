@@ -1,0 +1,21 @@
+{
+  "row": "R05",
+  "version": "C0",
+  "path": "P0",
+  "repeat": "B",
+  "exit_code": 0,
+  "timeout": false,
+  "native_complete": true,
+  "solve_wall_seconds": 41.90700000000652,
+  "sta_rows": [
+    "   1     1   1     0     2     2  600.       600.       600.0     ",
+    "   2     1   1     0     2     2  660.       60.0       60.00     ",
+    "   3     1   1     0     2     2  690.       30.0       30.00     ",
+    "   3     2   1     0     1     1  720.       60.0       30.00     "
+  ],
+  "extract_exit": 0,
+  "extract_timeout": false,
+  "native_fields_available": true,
+  "finished_utc": "2026-09-28T09:22:22.799842+00:00",
+  "remaining_solver_processes": []
+}

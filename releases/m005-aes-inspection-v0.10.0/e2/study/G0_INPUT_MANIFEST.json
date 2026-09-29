@@ -1,0 +1,1027 @@
+{
+  "created_utc": "2026-09-28T09:08:57.091736+00:00",
+  "files": [
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\inputs\\r20_repaired.for",
+      "bytes": 446530,
+      "sha256": "36ee4dccedf8c5fdf2d337cdc0d78891e5a090a00a87f03195e9892e0dacea43",
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP08b_r2\\src\\UEL_TWOPHASE_UPS_WP08b_r2_repaired.for"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\inputs\\historical_unsafe.for",
+      "bytes": 421159,
+      "sha256": "c94423558ac0efa605399db3bcc19d7e08529bab92895d764116451311f4e004",
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP08b\\src\\UEL_TWOPHASE_UPS_WP08b_unsafe_cp188A1.for"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\inputs\\historical_repaired.for",
+      "bytes": 421931,
+      "sha256": "61f5a831f4706380effcc0ce3ccf0344b92e851249e187c346eb4c2f68f4b136",
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP08b\\src\\UEL_TWOPHASE_UPS_WP08b_repaired_cp189A2.for"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\inputs\\cutback.inp",
+      "bytes": 828,
+      "sha256": "cff303d2c7cc7c77262668901c6e5c0da296e1f74684d87f4d4fd783e5d8cc0a",
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP08b_r2\\inputs\\wp08b_cutback_observable.inp"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\inputs\\continuous.inp",
+      "bytes": 994,
+      "sha256": "9415f26329a119643a44e5244a787a743e4664ae722a94802e71c3b948845eaa",
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP08b_r2\\inputs\\wp08b_continuous_observable.inp"
+    },
+    {
+      "path": "F:\\Abaqus learning\\code learning\\M005_E2_EXECUTION_20260928\\inputs\\wp08b_patch_model.inc",
+      "bytes": 641,
+      "sha256": "b02ec14e9ccc02ddae15b3787d615608dcecf60b7d88f706a6015372429c0e3f",
+      "source": "F:\\Abaqus learning\\code learning\\papers_rollback_consistent_multiphase_poromechanics_20260722\\paper1_methods\\verification\\WP08b_r2\\inputs\\wp08b_patch_model.inc"
+    }
+  ],
+  "source_scan": {
+    "r20_repaired.for": {
+      "includes": [
+        "ABA_PARAM.INC"
+      ],
+      "environment_reads": [
+        "DBG_AUDIT_MODE",
+        "DBG_CAPRAMP_AUDIT",
+        "DBG_CAPRAMP_AUDIT_FORCE_ONLY",
+        "DBG_CAPRAMP_AUDIT_MAX_COUNT",
+        "DBG_CAPRAMP_AUDIT_MIN_KSTEP",
+        "DBG_CAPRAMP_FORCE_SCALE",
+        "DBG_CAPRAMP_FORCE_SIGN",
+        "DBG_CAPRAMP_FRONT_FILTER_MIN_KINC",
+        "DBG_CAPRAMP_FRONT_FILTER_MIN_TIME",
+        "DBG_CAPRAMP_FRONT_JUMP_DPEQ_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_DPW_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_GTOT_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_J0",
+        "DBG_CAPRAMP_FRONT_JUMP_J1",
+        "DBG_CAPRAMP_FRONT_JUMP_MIN",
+        "DBG_CAPRAMP_FRONT_JUMP_PC_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_PEQF_REL_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_PEQF_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_QN_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_REG",
+        "DBG_CAPRAMP_FRONT_JUMP_SN_TOL",
+        "DBG_CAPRAMP_FRONT_RU_RATIO_TOL",
+        "DBG_CAPRAMP_FRONT_RU_REG",
+        "DBG_CAPRAMP_FRONT_TFILTER",
+        "DBG_CAPRAMP_FRONT_TFILTER_BETA_MIN",
+        "DBG_CAPRAMP_INVALID_MASK",
+        "DBG_CAPRAMP_LAMBDA",
+        "DBG_CAPRAMP_MODE",
+        "DBG_CAPRAMP_OLDSTATE_AUDIT",
+        "DBG_CAPRAMP_OLDSTATE_SUMMARY_ONLY",
+        "DBG_CAPRAMP_PC_FRONT_MIN",
+        "DBG_CAPRAMP_PC_FRONT_PC0",
+        "DBG_CAPRAMP_PC_FRONT_PC1",
+        "DBG_CAPRAMP_PC_FRONT_REG",
+        "DBG_CAPRAMP_PC_FRONT_SN0",
+        "DBG_CAPRAMP_PC_FRONT_SN1",
+        "DBG_CAPRAMP_PROBE_SEED_KSTEP",
+        "DBG_CAPRAMP_PROBE_TEST_KSTEP",
+        "DBG_CAPRAMP_PROBE_TIME_RAMP",
+        "DBG_CAPRAMP_RING_ELEM_FILE",
+        "DBG_CAPRAMP_RING_MAX_KINC",
+        "DBG_CAPRAMP_RING_MIN_KINC",
+        "DBG_CAPRAMP_RING_XMAX",
+        "DBG_CAPRAMP_RING_XMIN",
+        "DBG_CAPRAMP_RING_YMAX",
+        "DBG_CAPRAMP_RING_YMIN",
+        "DBG_CAPRAMP_SIGEFF_BAD_AUDIT",
+        "DBG_CAPRAMP_SIGEFF_BAD_MAX_COUNT",
+        "DBG_CAPRAMP_SIGEFF_BAD_TOL",
+        "DBG_CAPRAMP_SN_JUMP_BETA_MIN",
+        "DBG_CAPRAMP_SN_JUMP_FILTER",
+        "DBG_CAPRAMP_SN_JUMP_TOL",
+        "DBG_CAPRAMP_STATE_SEED",
+        "DBG_CAPRAMP_STATE_SEED_FORCE",
+        "DBG_CAPRAMP_TANGENT_SCALE",
+        "DBG_CAPRAMP_TIME",
+        "DBG_CAPRAMP_WELLB_FORCE_REG",
+        "DBG_CAPRAMP_WELLB_REG_INNER",
+        "DBG_CAPRAMP_WELLB_REG_MIN",
+        "DBG_CAPRAMP_WELLB_REG_RADIUS",
+        "DBG_CAPRAMP_WELLB_X",
+        "DBG_CAPRAMP_WELLB_Y",
+        "DBG_CP169_CASE_ID",
+        "DBG_CP170_CASE_ID",
+        "DBG_CP179B2_TAN_RAMP",
+        "DBG_CP179B2_TAN_RAMP_END",
+        "DBG_CP179B2_TAN_RAMP_START",
+        "DBG_CP184C_SCATTER_COPY_AUDIT_FILE",
+        "DBG_CP188A1_BENCHMARK_MODE",
+        "DBG_CP188A1_CHECKPOINT_FILE",
+        "DBG_CP189A1_CAPREF_AUDIT_FILE",
+        "DBG_FIELD_ANCHOR_ETA",
+        "DBG_FIELD_ANCHOR_REG",
+        "DBG_FIELD_CAPACITY_ETA",
+        "DBG_FIELD_CAPACITY_REG",
+        "DBG_FRONT_PNEWDT",
+        "DBG_FRONT_PNEWDT_GTOT_TOL",
+        "DBG_FRONT_PNEWDT_MIN",
+        "DBG_FRONT_PNEWDT_MIN_DTIME",
+        "DBG_FRONT_PNEWDT_MIN_KINC",
+        "DBG_FRONT_PNEWDT_QN_TOL",
+        "DBG_FRONT_PNEWDT_TARGET",
+        "DBG_GUARD_NONFINITE",
+        "DBG_LOC_ELEM_FILE",
+        "DBG_LOC_INC",
+        "DBG_LOC_MINIMAL",
+        "DBG_LOC_OUTFILE",
+        "DBG_LOC_STEP",
+        "DBG_MECH_PROBE_TAG",
+        "DBG_MECH_RHS_SIGN",
+        "DBG_MOBILITY_BETA",
+        "DBG_MOBILITY_CONTINUITY",
+        "DBG_MOBILITY_MIN_KINC",
+        "DBG_PC_CAP_MAX",
+        "DBG_PC_SLOPE_CAP_MAX",
+        "DBG_PC_SLOPE_CAP_REG",
+        "DBG_P_ANCHOR_ETA",
+        "DBG_P_ANCHOR_H",
+        "DBG_P_ANCHOR_PBOTTOM",
+        "DBG_P_ANCHOR_PTOP",
+        "DBG_P_ANCHOR_REG",
+        "DBG_P_CAPACITY_ETA",
+        "DBG_P_CAPACITY_REG",
+        "DBG_P_REG_SCALE",
+        "DBG_R1B_PEQ_CAPREF",
+        "DBG_R1B_PEQ_CAPREF_RAMP",
+        "DBG_R1B_PEQ_REF",
+        "DBG_R1B_PEQ_STEPREF",
+        "DBG_R1B_PEQ_ZERO",
+        "DBG_RAW_SN_JUMP_BETA_MIN",
+        "DBG_RAW_SN_JUMP_REG",
+        "DBG_RAW_SN_JUMP_TOL",
+        "DBG_REG_P_DIAG",
+        "DBG_REG_S_DIAG",
+        "DBG_SE_MIN",
+        "DBG_SN_BOUNDS",
+        "DBG_SN_MAX",
+        "DBG_SN_MIN",
+        "DBG_SN_SEED",
+        "DBG_SVARS_PW_BOTTOM",
+        "DBG_SVARS_PW_TOP",
+        "DBG_SVARS_SANITIZE_FILE",
+        "DBG_SVARS_SANITIZE_MODE",
+        "DBG_SVARS_Y_MAX",
+        "DBG_SVARS_Y_MIN",
+        "DBG_S_ANCHOR_ETA",
+        "DBG_S_ANCHOR_REG",
+        "DBG_S_ANCHOR_SNREF",
+        "DBG_S_CAPACITY_ETA",
+        "DBG_S_CAPACITY_REG",
+        "DBG_S_REG_SCALE",
+        "WP08A_CASE_ID",
+        "WP08A_RUN_DIR",
+        "WP08A_RUN_ID",
+        "WP08A_SCHEMA_VERSION",
+        "WP08A_SEGMENT_ID"
+      ],
+      "io_sites": [
+        {
+          "line": 836,
+          "text": "         DBG_SVARS_SANITIZE_FILE = ' '"
+        },
+        {
+          "line": 848,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_SVARS_SANITIZE_FILE ="
+        },
+        {
+          "line": 891,
+          "text": "               WRITE(*,*) '>> DBG_SVARS_SANITIZE_FILE = ',"
+        },
+        {
+          "line": 918,
+          "text": "         DBG_LOC_ELEM_FILE = ' '"
+        },
+        {
+          "line": 919,
+          "text": "         DBG_LOC_OUTFILE ="
+        },
+        {
+          "line": 920,
+          "text": "     1        'C:/Users/PUBLIC_USER/AppData/Local/Temp/uel_local_matrix_diag.txt'"
+        },
+        {
+          "line": 923,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_LOC_ELEM_FILE = DBG_LOC_TAG"
+        },
+        {
+          "line": 926,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_LOC_OUTFILE = DBG_LOC_TAG"
+        },
+        {
+          "line": 1035,
+          "text": "             OPEN(98,FILE=DBG_PATH,STATUS='REPLACE',IOSTAT=DBG_IOSTAT)"
+        },
+        {
+          "line": 1038,
+          "text": "                DBG_MECH_FILE = .TRUE."
+        },
+        {
+          "line": 1045,
+          "text": "                DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 1795,
+          "text": "                      CP153A_FILE ="
+        },
+        {
+          "line": 1796,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp156A2_svars192'//"
+        },
+        {
+          "line": 1800,
+          "text": "     1                   FILE=CP153A_FILE(1:"
+        },
+        {
+          "line": 2247,
+          "text": "                        CP157_FILE ="
+        },
+        {
+          "line": 2248,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp164B'//"
+        },
+        {
+          "line": 2252,
+          "text": "     1                     FILE=CP157_FILE(1:"
+        },
+        {
+          "line": 2348,
+          "text": "         OPEN(UNIT=DBG_LOC_UNIT, FILE=DBG_LOC_OUTFILE,"
+        },
+        {
+          "line": 2601,
+          "text": "         DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 2894,
+          "text": "            OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3786,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp184C_pressureTangentIsolation_'//"
+        },
+        {
+          "line": 3789,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4293,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp167_localAssemblyTermAudit_short'//"
+        },
+        {
+          "line": 4295,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 5441,
+          "text": "      INQUIRE(FILE=FPATH, EXIST=EXISTS)"
+        },
+        {
+          "line": 5448,
+          "text": "      OPEN(UNIT=UNIT, FILE=FPATH, STATUS='OLD', ACTION='READ',"
+        },
+        {
+          "line": 5508,
+          "text": "      FDBG = 'C:/Users/PUBLIC_USER/AppData/Local/Temp/dbg_r1b_newton.txt'"
+        },
+        {
+          "line": 5510,
+          "text": "      OPEN(UNIT=IUDBG, FILE=FDBG, STATUS='UNKNOWN',"
+        },
+        {
+          "line": 5759,
+          "text": "      DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 5770,
+          "text": "      DBG_MECH_FILE = (JELEM .EQ. 1 .AND. KSTEP .EQ. 2 .AND."
+        },
+        {
+          "line": 6676,
+          "text": "     1      FILE=SHARD_PATH(1:LEN_TRIM(SHARD_PATH)),"
+        },
+        {
+          "line": 7525,
+          "text": "         CAPRAMP_RING_FILE = ' '"
+        },
+        {
+          "line": 10634,
+          "text": "      DBG_PATH = 'C:/Users/PUBLIC_USER/AppData/Local/Temp/dbg_mech_probe.txt'"
+        }
+      ]
+    },
+    "historical_unsafe.for": {
+      "includes": [
+        "ABA_PARAM.INC"
+      ],
+      "environment_reads": [
+        "DBG_AUDIT_MODE",
+        "DBG_CAPRAMP_AUDIT",
+        "DBG_CAPRAMP_AUDIT_FORCE_ONLY",
+        "DBG_CAPRAMP_AUDIT_MAX_COUNT",
+        "DBG_CAPRAMP_AUDIT_MIN_KSTEP",
+        "DBG_CAPRAMP_FORCE_SCALE",
+        "DBG_CAPRAMP_FORCE_SIGN",
+        "DBG_CAPRAMP_FRONT_FILTER_MIN_KINC",
+        "DBG_CAPRAMP_FRONT_FILTER_MIN_TIME",
+        "DBG_CAPRAMP_FRONT_JUMP_DPEQ_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_DPW_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_GTOT_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_J0",
+        "DBG_CAPRAMP_FRONT_JUMP_J1",
+        "DBG_CAPRAMP_FRONT_JUMP_MIN",
+        "DBG_CAPRAMP_FRONT_JUMP_PC_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_PEQF_REL_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_PEQF_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_QN_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_REG",
+        "DBG_CAPRAMP_FRONT_JUMP_SN_TOL",
+        "DBG_CAPRAMP_FRONT_RU_RATIO_TOL",
+        "DBG_CAPRAMP_FRONT_RU_REG",
+        "DBG_CAPRAMP_FRONT_TFILTER",
+        "DBG_CAPRAMP_FRONT_TFILTER_BETA_MIN",
+        "DBG_CAPRAMP_INVALID_MASK",
+        "DBG_CAPRAMP_LAMBDA",
+        "DBG_CAPRAMP_MODE",
+        "DBG_CAPRAMP_OLDSTATE_AUDIT",
+        "DBG_CAPRAMP_OLDSTATE_SUMMARY_ONLY",
+        "DBG_CAPRAMP_PC_FRONT_MIN",
+        "DBG_CAPRAMP_PC_FRONT_PC0",
+        "DBG_CAPRAMP_PC_FRONT_PC1",
+        "DBG_CAPRAMP_PC_FRONT_REG",
+        "DBG_CAPRAMP_PC_FRONT_SN0",
+        "DBG_CAPRAMP_PC_FRONT_SN1",
+        "DBG_CAPRAMP_PROBE_SEED_KSTEP",
+        "DBG_CAPRAMP_PROBE_TEST_KSTEP",
+        "DBG_CAPRAMP_PROBE_TIME_RAMP",
+        "DBG_CAPRAMP_RING_ELEM_FILE",
+        "DBG_CAPRAMP_RING_MAX_KINC",
+        "DBG_CAPRAMP_RING_MIN_KINC",
+        "DBG_CAPRAMP_RING_XMAX",
+        "DBG_CAPRAMP_RING_XMIN",
+        "DBG_CAPRAMP_RING_YMAX",
+        "DBG_CAPRAMP_RING_YMIN",
+        "DBG_CAPRAMP_SIGEFF_BAD_AUDIT",
+        "DBG_CAPRAMP_SIGEFF_BAD_MAX_COUNT",
+        "DBG_CAPRAMP_SIGEFF_BAD_TOL",
+        "DBG_CAPRAMP_SN_JUMP_BETA_MIN",
+        "DBG_CAPRAMP_SN_JUMP_FILTER",
+        "DBG_CAPRAMP_SN_JUMP_TOL",
+        "DBG_CAPRAMP_STATE_SEED",
+        "DBG_CAPRAMP_STATE_SEED_FORCE",
+        "DBG_CAPRAMP_TANGENT_SCALE",
+        "DBG_CAPRAMP_TIME",
+        "DBG_CAPRAMP_WELLB_FORCE_REG",
+        "DBG_CAPRAMP_WELLB_REG_INNER",
+        "DBG_CAPRAMP_WELLB_REG_MIN",
+        "DBG_CAPRAMP_WELLB_REG_RADIUS",
+        "DBG_CAPRAMP_WELLB_X",
+        "DBG_CAPRAMP_WELLB_Y",
+        "DBG_CP168_GP_RECON_CSV_FILE",
+        "DBG_CP169_CASE_ID",
+        "DBG_CP169_UENTRY_CSV_FILE",
+        "DBG_CP170_CASE_ID",
+        "DBG_CP170_SVARS_CSV_FILE",
+        "DBG_CP174A_OUTPUT_CSV_FILE",
+        "DBG_CP175_FINAL_ARRAY_AUDIT_FILE",
+        "DBG_CP179A1_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179A2_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179A_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179B2_MECH_AUDIT_CSV_FILE",
+        "DBG_CP179B2_MECH_COUPLING_CSV_FILE",
+        "DBG_CP179B2_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179B2_TAN_RAMP",
+        "DBG_CP179B2_TAN_RAMP_END",
+        "DBG_CP179B2_TAN_RAMP_START",
+        "DBG_CP184C_PRESSURE_TANGENT_AUDIT_FILE",
+        "DBG_CP184C_SCATTER_COPY_AUDIT_FILE",
+        "DBG_CP188A1_BENCHMARK_MODE",
+        "DBG_CP188A1_CHECKPOINT_FILE",
+        "DBG_FIELD_ANCHOR_ETA",
+        "DBG_FIELD_ANCHOR_REG",
+        "DBG_FIELD_CAPACITY_ETA",
+        "DBG_FIELD_CAPACITY_REG",
+        "DBG_FRONT_PNEWDT",
+        "DBG_FRONT_PNEWDT_GTOT_TOL",
+        "DBG_FRONT_PNEWDT_MIN",
+        "DBG_FRONT_PNEWDT_MIN_DTIME",
+        "DBG_FRONT_PNEWDT_MIN_KINC",
+        "DBG_FRONT_PNEWDT_QN_TOL",
+        "DBG_FRONT_PNEWDT_TARGET",
+        "DBG_GUARD_NONFINITE",
+        "DBG_LOC_ELEM_FILE",
+        "DBG_LOC_INC",
+        "DBG_LOC_MINIMAL",
+        "DBG_LOC_OUTFILE",
+        "DBG_LOC_STEP",
+        "DBG_MECH_PROBE_TAG",
+        "DBG_MECH_RHS_SIGN",
+        "DBG_MOBILITY_BETA",
+        "DBG_MOBILITY_CONTINUITY",
+        "DBG_MOBILITY_MIN_KINC",
+        "DBG_PC_CAP_MAX",
+        "DBG_PC_SLOPE_CAP_MAX",
+        "DBG_PC_SLOPE_CAP_REG",
+        "DBG_P_ANCHOR_ETA",
+        "DBG_P_ANCHOR_H",
+        "DBG_P_ANCHOR_PBOTTOM",
+        "DBG_P_ANCHOR_PTOP",
+        "DBG_P_ANCHOR_REG",
+        "DBG_P_CAPACITY_ETA",
+        "DBG_P_CAPACITY_REG",
+        "DBG_P_REG_SCALE",
+        "DBG_R1B_PEQ_CAPREF",
+        "DBG_R1B_PEQ_CAPREF_RAMP",
+        "DBG_R1B_PEQ_REF",
+        "DBG_R1B_PEQ_STEPREF",
+        "DBG_R1B_PEQ_ZERO",
+        "DBG_RAW_SN_JUMP_BETA_MIN",
+        "DBG_RAW_SN_JUMP_REG",
+        "DBG_RAW_SN_JUMP_TOL",
+        "DBG_REG_P_DIAG",
+        "DBG_REG_S_DIAG",
+        "DBG_SE_MIN",
+        "DBG_SN_BOUNDS",
+        "DBG_SN_MAX",
+        "DBG_SN_MIN",
+        "DBG_SN_SEED",
+        "DBG_SVARS_PW_BOTTOM",
+        "DBG_SVARS_PW_TOP",
+        "DBG_SVARS_SANITIZE_FILE",
+        "DBG_SVARS_SANITIZE_MODE",
+        "DBG_SVARS_Y_MAX",
+        "DBG_SVARS_Y_MIN",
+        "DBG_S_ANCHOR_ETA",
+        "DBG_S_ANCHOR_REG",
+        "DBG_S_ANCHOR_SNREF",
+        "DBG_S_CAPACITY_ETA",
+        "DBG_S_CAPACITY_REG",
+        "DBG_S_REG_SCALE"
+      ],
+      "io_sites": [
+        {
+          "line": 819,
+          "text": "         DBG_SVARS_SANITIZE_FILE = ' '"
+        },
+        {
+          "line": 831,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_SVARS_SANITIZE_FILE ="
+        },
+        {
+          "line": 874,
+          "text": "               WRITE(*,*) '>> DBG_SVARS_SANITIZE_FILE = ',"
+        },
+        {
+          "line": 897,
+          "text": "         DBG_LOC_ELEM_FILE = ' '"
+        },
+        {
+          "line": 898,
+          "text": "         DBG_LOC_OUTFILE ="
+        },
+        {
+          "line": 899,
+          "text": "     1        'C:/Users/PUBLIC_USER/AppData/Local/Temp/uel_local_matrix_diag.txt'"
+        },
+        {
+          "line": 902,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_LOC_ELEM_FILE = DBG_LOC_TAG"
+        },
+        {
+          "line": 905,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_LOC_OUTFILE = DBG_LOC_TAG"
+        },
+        {
+          "line": 1013,
+          "text": "             OPEN(98,FILE=DBG_PATH,STATUS='REPLACE',IOSTAT=DBG_IOSTAT)"
+        },
+        {
+          "line": 1016,
+          "text": "                DBG_MECH_FILE = .TRUE."
+        },
+        {
+          "line": 1023,
+          "text": "                DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 1814,
+          "text": "                      CP153A_FILE ="
+        },
+        {
+          "line": 1815,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp156A2_svars192'//"
+        },
+        {
+          "line": 1819,
+          "text": "     1                   FILE=CP153A_FILE(1:"
+        },
+        {
+          "line": 2268,
+          "text": "                        CP157_FILE ="
+        },
+        {
+          "line": 2269,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp164B'//"
+        },
+        {
+          "line": 2273,
+          "text": "     1                     FILE=CP157_FILE(1:"
+        },
+        {
+          "line": 2363,
+          "text": "         OPEN(UNIT=DBG_LOC_UNIT, FILE=DBG_LOC_OUTFILE,"
+        },
+        {
+          "line": 2542,
+          "text": "                  CP157_FILE = ' '"
+        },
+        {
+          "line": 2547,
+          "text": "                     CP157_FILE ="
+        },
+        {
+          "line": 2548,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179A2_noActiveMobility'//"
+        },
+        {
+          "line": 2553,
+          "text": "     1               FILE=CP157_FILE(1:LEN_TRIM(CP157_FILE)),"
+        },
+        {
+          "line": 2645,
+          "text": "         DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 2798,
+          "text": "            OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3073,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179B2_noActive'//"
+        },
+        {
+          "line": 3076,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3248,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179B2_noActive'//"
+        },
+        {
+          "line": 3251,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3615,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp184C_pressureTangentIsolation_'//"
+        },
+        {
+          "line": 3618,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3732,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp184C_pressureTangentIsolation_'//"
+        },
+        {
+          "line": 3735,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4239,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp167_localAssemblyTermAudit_short'//"
+        },
+        {
+          "line": 4241,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4364,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179B2_noActive'//"
+        },
+        {
+          "line": 4368,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4758,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179A2_noActiveMobility'//"
+        },
+        {
+          "line": 4762,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4960,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp169_restartPrimaryDOF_Audit'//"
+        },
+        {
+          "line": 4963,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 5187,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp170_restartPrimaryDOFMechanism'//"
+        },
+        {
+          "line": 5190,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 5461,
+          "text": "      INQUIRE(FILE=FPATH, EXIST=EXISTS)"
+        },
+        {
+          "line": 5468,
+          "text": "      OPEN(UNIT=UNIT, FILE=FPATH, STATUS='OLD', ACTION='READ',"
+        },
+        {
+          "line": 5528,
+          "text": "      FDBG = 'C:/Users/PUBLIC_USER/AppData/Local/Temp/dbg_r1b_newton.txt'"
+        },
+        {
+          "line": 5530,
+          "text": "      OPEN(UNIT=IUDBG, FILE=FDBG, STATUS='UNKNOWN',"
+        },
+        {
+          "line": 5771,
+          "text": "      DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 5779,
+          "text": "      DBG_MECH_FILE = (JELEM .EQ. 1 .AND. KSTEP .EQ. 2 .AND."
+        },
+        {
+          "line": 7054,
+          "text": "         CAPRAMP_RING_FILE = ' '"
+        },
+        {
+          "line": 10083,
+          "text": "      DBG_PATH = 'C:/Users/PUBLIC_USER/AppData/Local/Temp/dbg_mech_probe.txt'"
+        }
+      ]
+    },
+    "historical_repaired.for": {
+      "includes": [
+        "ABA_PARAM.INC"
+      ],
+      "environment_reads": [
+        "DBG_AUDIT_MODE",
+        "DBG_CAPRAMP_AUDIT",
+        "DBG_CAPRAMP_AUDIT_FORCE_ONLY",
+        "DBG_CAPRAMP_AUDIT_MAX_COUNT",
+        "DBG_CAPRAMP_AUDIT_MIN_KSTEP",
+        "DBG_CAPRAMP_FORCE_SCALE",
+        "DBG_CAPRAMP_FORCE_SIGN",
+        "DBG_CAPRAMP_FRONT_FILTER_MIN_KINC",
+        "DBG_CAPRAMP_FRONT_FILTER_MIN_TIME",
+        "DBG_CAPRAMP_FRONT_JUMP_DPEQ_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_DPW_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_GTOT_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_J0",
+        "DBG_CAPRAMP_FRONT_JUMP_J1",
+        "DBG_CAPRAMP_FRONT_JUMP_MIN",
+        "DBG_CAPRAMP_FRONT_JUMP_PC_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_PEQF_REL_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_PEQF_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_QN_TOL",
+        "DBG_CAPRAMP_FRONT_JUMP_REG",
+        "DBG_CAPRAMP_FRONT_JUMP_SN_TOL",
+        "DBG_CAPRAMP_FRONT_RU_RATIO_TOL",
+        "DBG_CAPRAMP_FRONT_RU_REG",
+        "DBG_CAPRAMP_FRONT_TFILTER",
+        "DBG_CAPRAMP_FRONT_TFILTER_BETA_MIN",
+        "DBG_CAPRAMP_INVALID_MASK",
+        "DBG_CAPRAMP_LAMBDA",
+        "DBG_CAPRAMP_MODE",
+        "DBG_CAPRAMP_OLDSTATE_AUDIT",
+        "DBG_CAPRAMP_OLDSTATE_SUMMARY_ONLY",
+        "DBG_CAPRAMP_PC_FRONT_MIN",
+        "DBG_CAPRAMP_PC_FRONT_PC0",
+        "DBG_CAPRAMP_PC_FRONT_PC1",
+        "DBG_CAPRAMP_PC_FRONT_REG",
+        "DBG_CAPRAMP_PC_FRONT_SN0",
+        "DBG_CAPRAMP_PC_FRONT_SN1",
+        "DBG_CAPRAMP_PROBE_SEED_KSTEP",
+        "DBG_CAPRAMP_PROBE_TEST_KSTEP",
+        "DBG_CAPRAMP_PROBE_TIME_RAMP",
+        "DBG_CAPRAMP_RING_ELEM_FILE",
+        "DBG_CAPRAMP_RING_MAX_KINC",
+        "DBG_CAPRAMP_RING_MIN_KINC",
+        "DBG_CAPRAMP_RING_XMAX",
+        "DBG_CAPRAMP_RING_XMIN",
+        "DBG_CAPRAMP_RING_YMAX",
+        "DBG_CAPRAMP_RING_YMIN",
+        "DBG_CAPRAMP_SIGEFF_BAD_AUDIT",
+        "DBG_CAPRAMP_SIGEFF_BAD_MAX_COUNT",
+        "DBG_CAPRAMP_SIGEFF_BAD_TOL",
+        "DBG_CAPRAMP_SN_JUMP_BETA_MIN",
+        "DBG_CAPRAMP_SN_JUMP_FILTER",
+        "DBG_CAPRAMP_SN_JUMP_TOL",
+        "DBG_CAPRAMP_STATE_SEED",
+        "DBG_CAPRAMP_STATE_SEED_FORCE",
+        "DBG_CAPRAMP_TANGENT_SCALE",
+        "DBG_CAPRAMP_TIME",
+        "DBG_CAPRAMP_WELLB_FORCE_REG",
+        "DBG_CAPRAMP_WELLB_REG_INNER",
+        "DBG_CAPRAMP_WELLB_REG_MIN",
+        "DBG_CAPRAMP_WELLB_REG_RADIUS",
+        "DBG_CAPRAMP_WELLB_X",
+        "DBG_CAPRAMP_WELLB_Y",
+        "DBG_CP168_GP_RECON_CSV_FILE",
+        "DBG_CP169_CASE_ID",
+        "DBG_CP169_UENTRY_CSV_FILE",
+        "DBG_CP170_CASE_ID",
+        "DBG_CP170_SVARS_CSV_FILE",
+        "DBG_CP174A_OUTPUT_CSV_FILE",
+        "DBG_CP175_FINAL_ARRAY_AUDIT_FILE",
+        "DBG_CP179A1_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179A2_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179A_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179B2_MECH_AUDIT_CSV_FILE",
+        "DBG_CP179B2_MECH_COUPLING_CSV_FILE",
+        "DBG_CP179B2_REAL_OUTPUT_CSV_FILE",
+        "DBG_CP179B2_TAN_RAMP",
+        "DBG_CP179B2_TAN_RAMP_END",
+        "DBG_CP179B2_TAN_RAMP_START",
+        "DBG_CP184C_PRESSURE_TANGENT_AUDIT_FILE",
+        "DBG_CP184C_SCATTER_COPY_AUDIT_FILE",
+        "DBG_CP188A1_BENCHMARK_MODE",
+        "DBG_CP188A1_CHECKPOINT_FILE",
+        "DBG_CP189A1_CAPREF_AUDIT_FILE",
+        "DBG_FIELD_ANCHOR_ETA",
+        "DBG_FIELD_ANCHOR_REG",
+        "DBG_FIELD_CAPACITY_ETA",
+        "DBG_FIELD_CAPACITY_REG",
+        "DBG_FRONT_PNEWDT",
+        "DBG_FRONT_PNEWDT_GTOT_TOL",
+        "DBG_FRONT_PNEWDT_MIN",
+        "DBG_FRONT_PNEWDT_MIN_DTIME",
+        "DBG_FRONT_PNEWDT_MIN_KINC",
+        "DBG_FRONT_PNEWDT_QN_TOL",
+        "DBG_FRONT_PNEWDT_TARGET",
+        "DBG_GUARD_NONFINITE",
+        "DBG_LOC_ELEM_FILE",
+        "DBG_LOC_INC",
+        "DBG_LOC_MINIMAL",
+        "DBG_LOC_OUTFILE",
+        "DBG_LOC_STEP",
+        "DBG_MECH_PROBE_TAG",
+        "DBG_MECH_RHS_SIGN",
+        "DBG_MOBILITY_BETA",
+        "DBG_MOBILITY_CONTINUITY",
+        "DBG_MOBILITY_MIN_KINC",
+        "DBG_PC_CAP_MAX",
+        "DBG_PC_SLOPE_CAP_MAX",
+        "DBG_PC_SLOPE_CAP_REG",
+        "DBG_P_ANCHOR_ETA",
+        "DBG_P_ANCHOR_H",
+        "DBG_P_ANCHOR_PBOTTOM",
+        "DBG_P_ANCHOR_PTOP",
+        "DBG_P_ANCHOR_REG",
+        "DBG_P_CAPACITY_ETA",
+        "DBG_P_CAPACITY_REG",
+        "DBG_P_REG_SCALE",
+        "DBG_R1B_PEQ_CAPREF",
+        "DBG_R1B_PEQ_CAPREF_RAMP",
+        "DBG_R1B_PEQ_REF",
+        "DBG_R1B_PEQ_STEPREF",
+        "DBG_R1B_PEQ_ZERO",
+        "DBG_RAW_SN_JUMP_BETA_MIN",
+        "DBG_RAW_SN_JUMP_REG",
+        "DBG_RAW_SN_JUMP_TOL",
+        "DBG_REG_P_DIAG",
+        "DBG_REG_S_DIAG",
+        "DBG_SE_MIN",
+        "DBG_SN_BOUNDS",
+        "DBG_SN_MAX",
+        "DBG_SN_MIN",
+        "DBG_SN_SEED",
+        "DBG_SVARS_PW_BOTTOM",
+        "DBG_SVARS_PW_TOP",
+        "DBG_SVARS_SANITIZE_FILE",
+        "DBG_SVARS_SANITIZE_MODE",
+        "DBG_SVARS_Y_MAX",
+        "DBG_SVARS_Y_MIN",
+        "DBG_S_ANCHOR_ETA",
+        "DBG_S_ANCHOR_REG",
+        "DBG_S_ANCHOR_SNREF",
+        "DBG_S_CAPACITY_ETA",
+        "DBG_S_CAPACITY_REG",
+        "DBG_S_REG_SCALE"
+      ],
+      "io_sites": [
+        {
+          "line": 815,
+          "text": "         DBG_SVARS_SANITIZE_FILE = ' '"
+        },
+        {
+          "line": 827,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_SVARS_SANITIZE_FILE ="
+        },
+        {
+          "line": 870,
+          "text": "               WRITE(*,*) '>> DBG_SVARS_SANITIZE_FILE = ',"
+        },
+        {
+          "line": 897,
+          "text": "         DBG_LOC_ELEM_FILE = ' '"
+        },
+        {
+          "line": 898,
+          "text": "         DBG_LOC_OUTFILE ="
+        },
+        {
+          "line": 899,
+          "text": "     1        'C:/Users/PUBLIC_USER/AppData/Local/Temp/uel_local_matrix_diag.txt'"
+        },
+        {
+          "line": 902,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_LOC_ELEM_FILE = DBG_LOC_TAG"
+        },
+        {
+          "line": 905,
+          "text": "         IF (LEN_TRIM(DBG_LOC_TAG) .GT. 0) DBG_LOC_OUTFILE = DBG_LOC_TAG"
+        },
+        {
+          "line": 1013,
+          "text": "             OPEN(98,FILE=DBG_PATH,STATUS='REPLACE',IOSTAT=DBG_IOSTAT)"
+        },
+        {
+          "line": 1016,
+          "text": "                DBG_MECH_FILE = .TRUE."
+        },
+        {
+          "line": 1023,
+          "text": "                DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 1763,
+          "text": "                      CP153A_FILE ="
+        },
+        {
+          "line": 1764,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp156A2_svars192'//"
+        },
+        {
+          "line": 1768,
+          "text": "     1                   FILE=CP153A_FILE(1:"
+        },
+        {
+          "line": 2215,
+          "text": "                        CP157_FILE ="
+        },
+        {
+          "line": 2216,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp164B'//"
+        },
+        {
+          "line": 2220,
+          "text": "     1                     FILE=CP157_FILE(1:"
+        },
+        {
+          "line": 2316,
+          "text": "         OPEN(UNIT=DBG_LOC_UNIT, FILE=DBG_LOC_OUTFILE,"
+        },
+        {
+          "line": 2495,
+          "text": "                  CP157_FILE = ' '"
+        },
+        {
+          "line": 2500,
+          "text": "                     CP157_FILE ="
+        },
+        {
+          "line": 2501,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179A2_noActiveMobility'//"
+        },
+        {
+          "line": 2506,
+          "text": "     1               FILE=CP157_FILE(1:LEN_TRIM(CP157_FILE)),"
+        },
+        {
+          "line": 2598,
+          "text": "         DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 2739,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILEPATH(1:LEN_TRIM(FILEPATH)),"
+        },
+        {
+          "line": 2841,
+          "text": "            OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3116,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179B2_noActive'//"
+        },
+        {
+          "line": 3119,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3291,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179B2_noActive'//"
+        },
+        {
+          "line": 3294,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3658,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp184C_pressureTangentIsolation_'//"
+        },
+        {
+          "line": 3661,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 3775,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp184C_pressureTangentIsolation_'//"
+        },
+        {
+          "line": 3778,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4282,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp167_localAssemblyTermAudit_short'//"
+        },
+        {
+          "line": 4284,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4407,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179B2_noActive'//"
+        },
+        {
+          "line": 4411,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 4801,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp179A2_noActiveMobility'//"
+        },
+        {
+          "line": 4805,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 5003,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp169_restartPrimaryDOF_Audit'//"
+        },
+        {
+          "line": 5006,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 5230,
+          "text": "     1 'C:\\abq_runs\\ac128wo_cp170_restartPrimaryDOFMechanism'//"
+        },
+        {
+          "line": 5233,
+          "text": "         OPEN(UNIT=UNIT, FILE=FILE_PATH(1:LEN_TRIM(FILE_PATH)),"
+        },
+        {
+          "line": 5504,
+          "text": "      INQUIRE(FILE=FPATH, EXIST=EXISTS)"
+        },
+        {
+          "line": 5511,
+          "text": "      OPEN(UNIT=UNIT, FILE=FPATH, STATUS='OLD', ACTION='READ',"
+        },
+        {
+          "line": 5571,
+          "text": "      FDBG = 'C:/Users/PUBLIC_USER/AppData/Local/Temp/dbg_r1b_newton.txt'"
+        },
+        {
+          "line": 5573,
+          "text": "      OPEN(UNIT=IUDBG, FILE=FDBG, STATUS='UNKNOWN',"
+        },
+        {
+          "line": 5814,
+          "text": "      DBG_MECH_FILE = .FALSE."
+        },
+        {
+          "line": 5822,
+          "text": "      DBG_MECH_FILE = (JELEM .EQ. 1 .AND. KSTEP .EQ. 2 .AND."
+        },
+        {
+          "line": 7086,
+          "text": "         CAPRAMP_RING_FILE = ' '"
+        },
+        {
+          "line": 10113,
+          "text": "      DBG_PATH = 'C:/Users/PUBLIC_USER/AppData/Local/Temp/dbg_mech_probe.txt'"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "R01",
+  "deck": "A_P1",
+  "frames": [
+    {
+      "step": "LOAD1",
+      "time": 1.0,
+      "stress_max_normalized_error": 2.8218936140506082e-08,
+      "alpha_max_error": 0.0,
+      "stress_first_point": [
+        141.34616088867188,
+        60.57692337036133,
+        60.57692337036133,
+        4.756841486223949e-31,
+        2.736568105605184e-16,
+        -0.0
+      ],
+      "alpha_first_point": 0.0,
+      "reference_stress": [
+        141.34615384615384,
+        60.576923076923066,
+        60.576923076923066,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_alpha": 0.0,
+      "net_reaction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "field_precision": [
+        "SINGLE_PRECISION"
+      ],
+      "point_count": 8
+    },
+    {
+      "step": "LOAD2",
+      "time": 0.5,
+      "stress_max_normalized_error": 3.143198670713892e-08,
+      "alpha_max_error": 3.5540382919627134e-11,
+      "stress_first_point": [
+        736.91748046875,
+        484.666259765625,
+        484.666259765625,
+        1.2570583303230195e-30,
+        -1.9722935595502993e-15,
+        0.0
+      ],
+      "alpha_first_point": 0.0011256297584623098,
+      "reference_stress": [
+        736.9175062972272,
+        484.6662468513864,
+        484.6662468513864,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_alpha": 0.001125629722921927,
+      "net_reaction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "field_precision": [
+        "SINGLE_PRECISION"
+      ],
+      "point_count": 8
+    },
+    {
+      "step": "LOAD2",
+      "time": 1.0,
+      "stress_max_normalized_error": 1.3782971587390817e-08,
+      "alpha_max_error": 3.40154640565693e-12,
+      "stress_first_point": [
+        1220.5919189453125,
+        964.7040405273438,
+        964.7040405273438,
+        -4.993725697208435e-31,
+        8.840448989175242e-16,
+        0.0
+      ],
+      "alpha_first_point": 0.002943954663351178,
+      "reference_stress": [
+        1220.591939546598,
+        964.704030226701,
+        964.704030226701,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_alpha": 0.0029439546599496318,
+      "net_reaction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "field_precision": [
+        "SINGLE_PRECISION"
+      ],
+      "point_count": 8
+    },
+    {
+      "step": "LOAD3",
+      "time": 0.5,
+      "stress_max_normalized_error": 3.348821274193386e-08,
+      "alpha_max_error": 3.40154640565693e-12,
+      "stress_first_point": [
+        513.8611450195312,
+        661.8193969726562,
+        661.8193969726562,
+        -1.9791457961630857e-30,
+        -2.3998366160504596e-15,
+        0.0
+      ],
+      "alpha_first_point": 0.002943954663351178,
+      "reference_stress": [
+        513.861170315829,
+        661.8194148420857,
+        661.8194148420857,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_alpha": 0.0029439546599496318,
+      "net_reaction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "field_precision": [
+        "SINGLE_PRECISION"
+      ],
+      "point_count": 8
+    },
+    {
+      "step": "LOAD3",
+      "time": 1.0,
+      "stress_max_normalized_error": 4.5574691723802425e-08,
+      "alpha_max_error": 2.2567271662499166e-10,
+      "stress_first_point": [
+        2.79306697845459,
+        261.10345458984375,
+        261.10345458984375,
+        -2.3376604764972116e-31,
+        -2.660659448091977e-15,
+        -0.0
+      ],
+      "alpha_first_point": 0.004155199509114027,
+      "reference_stress": [
+        2.7930670202855197,
+        261.1034664898574,
+        261.1034664898574,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_alpha": 0.004155199734786744,
+      "net_reaction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "field_precision": [
+        "SINGLE_PRECISION"
+      ],
+      "point_count": 8
+    }
+  ],
+  "max_stress_normalized_error": 4.5574691723802425e-08,
+  "max_alpha_error": 2.2567271662499166e-10,
+  "reference_screen_pass": true,
+  "trace_rows": 96,
+  "rejection_call_records": 8,
+  "reuse_call_records": 0,
+  "max_used_host_state_difference": 0.0,
+  "smooth_calls": 88,
+  "smooth_fd_pass": 88,
+  "smooth_fd_fail": 0,
+  "near_switch_calls": 8,
+  "max_smooth_fd_error": 7.500702862577358e-09,
+  "fault_reused_at_rejected_start": false
+}

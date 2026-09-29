@@ -1,0 +1,14 @@
+[
+  {
+    "step": "LOAD1",
+    "time": 0.0,
+    "increment": 0,
+    "fields": {
+      "S": [
+        {
+          "element": 1,
+          "node": null,
+          "ip": 1,
+          "precision": "SINGLE_PRECISION",
+          "data": [
+            

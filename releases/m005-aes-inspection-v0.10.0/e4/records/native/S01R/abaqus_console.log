@@ -1,0 +1,26 @@
+ABAQUS Warning: Recursive loop detected when expanding environment variables:
+[PUBLIC REDACTION: local PATH inventory omitted.]
+Variable will be skipped.
+
+Analysis initiated from SIMULIA established products
+Abaqus JOB e4
+Abaqus 2026
+Abaqus License Manager checked out the following licenses:
+[PUBLIC REDACTION: license server and token allocation omitted.]
+[PUBLIC REDACTION: license capacity omitted.]
+Begin Analysis Input File Processor
+9/29/2026 10:34:34 AM
+Run pre.exe
+9/29/2026 10:34:47 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+9/29/2026 10:34:47 AM
+Run standard.exe
+9/29/2026 10:35:03 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+9/29/2026 10:35:03 AM
+Run SMASimUtility.exe
+9/29/2026 10:35:04 AM
+End SIM Wrap-up
+Abaqus JOB e4 COMPLETED

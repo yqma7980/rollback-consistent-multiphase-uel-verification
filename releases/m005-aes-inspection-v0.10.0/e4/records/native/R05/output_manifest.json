@@ -1,0 +1,112 @@
+[
+  {
+    "path": "abaqus_console.log",
+    "bytes": 8410,
+    "sha256": "86c6206e0834751c71a5f71b40a916201222391a5004ad8c0dbf4bc3689e8074"
+  },
+  {
+    "path": "e4.com",
+    "bytes": 3631,
+    "sha256": "5bdd80b0b7d0e52c4c9fc99046c6c601d39ab348141dbeccdea151f403210bd4"
+  },
+  {
+    "path": "e4.dat",
+    "bytes": 18823,
+    "sha256": "4c36ebede75171933ad9e8192d022914b205ac92273f509e100955d58fe70eb1"
+  },
+  {
+    "path": "e4.msg",
+    "bytes": 22696,
+    "sha256": "66ff7111deb19e1878d6efa3222e12c20e5bc4c690458b0597b4784c66648333"
+  },
+  {
+    "path": "e4.odb",
+    "bytes": 325676,
+    "sha256": "fa0f256a65d96183fd42f65e0765dac4d0c5cb95340f99fc9417d6e796fe1827"
+  },
+  {
+    "path": "e4.prt",
+    "bytes": 171,
+    "sha256": "c4d3038f1b9f0ae823fc939d0f1cd9e47ba7cd00fb755cf39487b851a1187fa6"
+  },
+  {
+    "path": "e4.sta",
+    "bytes": 783,
+    "sha256": "edca25000de32493ef8c06e53e72a5d8b671715e36a480962eb8c6eedd89df04"
+  },
+  {
+    "path": "extract.cmd",
+    "bytes": 134,
+    "sha256": "0594a1886ad4eaad00f8f0d69bf14ac8600b67a70dd52c2580a7a51e2f81c368"
+  },
+  {
+    "path": "extract.log",
+    "bytes": 4404,
+    "sha256": "d11c9f7b2fd53af04a9f9c80a6332d78827baf9d82d5d18b5bbf561aa67e4a15"
+  },
+  {
+    "path": "extract.log.pid.json",
+    "bytes": 145,
+    "sha256": "6aeedbcb0cdc132cd61b781e1783c59f1c13f2531a2a82fb5a396ba1ef330c11"
+  },
+  {
+    "path": "extract_odb.py",
+    "bytes": 1143,
+    "sha256": "a465586c5eafb14d364bfff4a1a5f035d0579a59c5840cbf53fc7d532811e1aa"
+  },
+  {
+    "path": "launch.cmd",
+    "bytes": 685,
+    "sha256": "b39fb0b004602b270814ce1a564db8bc9b31a009c9d8793ab32af3a70dfd41e4"
+  },
+  {
+    "path": "launcher.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "launcher.log.pid.json",
+    "bytes": 144,
+    "sha256": "0f581cb36d440ca847963a7ae2230ded560943bef0a87a7722b7e434cb0679e6"
+  },
+  {
+    "path": "model.inp",
+    "bytes": 1687,
+    "sha256": "a526c575529fd0d3cdca9cc81db2182026c8bf291eafdfff7b69249b93da283c"
+  },
+  {
+    "path": "native_fields.json",
+    "bytes": 157890,
+    "sha256": "2fd1af4daea1dd41a2687b9eaa1f401e4931768a9f0d9959b8bf3423ae61f093"
+  },
+  {
+    "path": "oneapi.log",
+    "bytes": 480,
+    "sha256": "a039f44fa216ad6b60679dd09f59d2eac70f737700df1e620876179c2f6e6e6e"
+  },
+  {
+    "path": "run_config.json",
+    "bytes": 1653,
+    "sha256": "b09eb87262b43a07ba1bd9208ecbc055b02dce96ff86b4c1a7fab359b544d165"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 883,
+    "sha256": "166754b99298365d7c766823a576e2901b612fca4ba857fa0c1aa0f2ba61720f"
+  },
+  {
+    "path": "trace.csv",
+    "bytes": 97104,
+    "sha256": "7e61965a15b19c00f003d1347f7476bac0016c2ac269715686cef0402df0815a"
+  },
+  {
+    "path": "umat_all.for",
+    "bytes": 4956,
+    "sha256": "8651852aadbd74bdfe65e12ef9ebaa8309606a6b47c883f91a5779079b7d540c"
+  },
+  {
+    "path": "vcvars.log",
+    "bytes": 298,
+    "sha256": "6c347f86bdb607585c154f79d3bcd32a31630307af9e67d55c077531c915630c"
+  }
+]

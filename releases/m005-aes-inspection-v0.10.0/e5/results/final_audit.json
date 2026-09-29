@@ -1,0 +1,352 @@
+{
+  "all_native_complete": true,
+  "frames_per_run": {
+    "Q01": 5,
+    "Q02": 5,
+    "R01": 5,
+    "R02": 5,
+    "R03": 5,
+    "R04": 5,
+    "R05": 5,
+    "R06": 5,
+    "R07": 5,
+    "T01": 5,
+    "T02": 5
+  },
+  "malformed_output_checks_rejected": [
+    "missing_affected_frame",
+    "nonfinite_second_point",
+    "duplicate_point"
+  ],
+  "frozen_inputs_unchanged": true,
+  "repeat_checks": [
+    {
+      "runs": [
+        "R01",
+        "T01"
+      ],
+      "trace_bytes_equal": true,
+      "fields_equal": true
+    },
+    {
+      "runs": [
+        "R03",
+        "T02"
+      ],
+      "trace_bytes_equal": true,
+      "fields_equal": true
+    }
+  ],
+  "mechanism": {
+    "reuse_count": 16,
+    "reuse_nonzero": 8,
+    "uses": [
+      {
+        "line": 33,
+        "element": 1,
+        "ip": 1,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 34,
+        "element": 1,
+        "ip": 2,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 35,
+        "element": 1,
+        "ip": 3,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.00108177401943145
+      },
+      {
+        "line": 36,
+        "element": 1,
+        "ip": 4,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.00108177401943145
+      },
+      {
+        "line": 37,
+        "element": 1,
+        "ip": 5,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431451
+      },
+      {
+        "line": 38,
+        "element": 1,
+        "ip": 6,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431451
+      },
+      {
+        "line": 39,
+        "element": 1,
+        "ip": 7,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 40,
+        "element": 1,
+        "ip": 8,
+        "nonzero_increment": false,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 41,
+        "element": 1,
+        "ip": 1,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 42,
+        "element": 1,
+        "ip": 2,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 43,
+        "element": 1,
+        "ip": 3,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.00108177401943145
+      },
+      {
+        "line": 44,
+        "element": 1,
+        "ip": 4,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.00108177401943145
+      },
+      {
+        "line": 45,
+        "element": 1,
+        "ip": 5,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431451
+      },
+      {
+        "line": 46,
+        "element": 1,
+        "ip": 6,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431451
+      },
+      {
+        "line": 47,
+        "element": 1,
+        "ip": 7,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      },
+      {
+        "line": 48,
+        "element": 1,
+        "ip": 8,
+        "nonzero_increment": true,
+        "host_alpha": 0.0,
+        "used_alpha": 0.001081774019431449
+      }
+    ],
+    "matched_count": 8,
+    "matched_nonzero": 0,
+    "matched_witnesses": [
+      {
+        "fault_line": 33,
+        "nonzero_increment": false,
+        "safe_stress": [
+          99.99999999999999,
+          42.85714285714286,
+          42.85714285714286,
+          8.757017546998305e-15,
+          6.020449563561334e-15,
+          -6.206468052762165e-46
+        ],
+        "fault_stress": [
+          -74.74811083123397,
+          130.2311982727599,
+          130.2311982727599,
+          -2.694933548625987e-14,
+          -2.159618286059929e-14,
+          1.676202207411689e-45
+        ],
+        "restored_error_MPa": 1.4210854715202004e-14
+      },
+      {
+        "fault_line": 34,
+        "nonzero_increment": false,
+        "safe_stress": [
+          99.99999999999999,
+          42.85714285714286,
+          42.85714285714286,
+          3.119687501118146e-14,
+          2.243985746418316e-14,
+          2.226233105882081e-46
+        ],
+        "fault_stress": [
+          -74.74811083123397,
+          130.2311982727599,
+          130.2311982727599,
+          -9.40543164882945e-14,
+          -8.049486338950644e-14,
+          -3.034513884256385e-46
+        ],
+        "restored_error_MPa": 1.4210854715202004e-14
+      },
+      {
+        "fault_line": 35,
+        "nonzero_increment": false,
+        "safe_stress": [
+          100.0,
+          42.85714285714285,
+          42.85714285714285,
+          8.757017546998305e-15,
+          -7.662390353623515e-15,
+          -6.476314489838782e-46
+        ],
+        "fault_stress": [
+          -74.74811083123417,
+          130.2311982727601,
+          130.2311982727601,
+          -2.694933548625991e-14,
+          2.302275678433274e-14,
+          1.552942455387769e-45
+        ],
+        "restored_error_MPa": 2.842170943040401e-14
+      },
+      {
+        "fault_line": 36,
+        "nonzero_increment": false,
+        "safe_stress": [
+          100.0,
+          42.85714285714285,
+          42.85714285714285,
+          3.119687501118146e-14,
+          -2.627105264099492e-14,
+          -1.619078622459695e-46
+        ],
+        "fault_stress": [
+          -74.74811083123417,
+          130.2311982727601,
+          130.2311982727601,
+          -9.40543164882946e-14,
+          7.638471232962241e-14,
+          4.982643090655248e-46
+        ],
+        "restored_error_MPa": 2.842170943040401e-14
+      },
+      {
+        "fault_line": 37,
+        "nonzero_increment": false,
+        "safe_stress": [
+          100.0,
+          42.85714285714285,
+          42.85714285714285,
+          -4.925822370186545e-15,
+          6.020449563561334e-15,
+          -6.476314489838782e-46
+        ],
+        "fault_stress": [
+          -74.74811083123434,
+          130.23119827276,
+          130.23119827276,
+          1.99012512232508e-14,
+          -2.159618286059931e-14,
+          1.662971150606352e-45
+        ],
+        "restored_error_MPa": 2.842170943040401e-14
+      },
+      {
+        "fault_line": 38,
+        "nonzero_increment": false,
+        "safe_stress": [
+          100.0,
+          42.85714285714285,
+          42.85714285714285,
+          -1.970328948074619e-14,
+          2.243985746418316e-14,
+          5.127082304455702e-46
+        ],
+        "fault_stress": [
+          -74.74811083123434,
+          130.23119827276,
+          130.23119827276,
+          7.96050048930032e-14,
+          -8.049486338950652e-14,
+          -8.488968728843868e-46
+        ],
+        "restored_error_MPa": 2.842170943040401e-14
+      },
+      {
+        "fault_line": 39,
+        "nonzero_increment": false,
+        "safe_stress": [
+          99.99999999999999,
+          42.85714285714285,
+          42.85714285714285,
+          -4.925822370186545e-15,
+          -7.115076756936121e-15,
+          -7.555700238145245e-46
+        ],
+        "fault_stress": [
+          -74.7481108312342,
+          130.2311982727599,
+          130.2311982727599,
+          1.990125122325079e-14,
+          2.105946743336917e-14,
+          2.930391266007983e-45
+        ],
+        "restored_error_MPa": 1.4210854715202004e-14
+      },
+      {
+        "fault_line": 40,
+        "nonzero_increment": false,
+        "safe_stress": [
+          99.99999999999999,
+          42.85714285714285,
+          42.85714285714285,
+          -1.970328948074619e-14,
+          -3.064956141449407e-14,
+          3.508003681996007e-46
+        ],
+        "fault_stress": [
+          -74.7481108312342,
+          130.2311982727599,
+          130.2311982727599,
+          7.960500489300317e-14,
+          7.423785062070187e-14,
+          -2.68111042404925e-46
+        ],
+        "restored_error_MPa": 1.4210854715202004e-14
+      }
+    ],
+    "max_rescue_error": 2.842170943040401e-14,
+    "executable_sha256": "36e31a866582878db7330424b095b17cc03167593966b6e1c70f81a8ec4c06b7",
+    "core_sha256": "c6ce93664a27f411188e263bdde7b0f3bb3e2821e26414e84681e1c80eefa970"
+  },
+  "new_native_attempts": 11,
+  "unused_budget": 1,
+  "no_further_native_runs_planned": true
+}

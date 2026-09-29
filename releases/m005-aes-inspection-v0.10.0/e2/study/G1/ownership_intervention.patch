@@ -1,0 +1,158 @@
+--- C0_private.for
++++ C1_host_owned.for
+@@ -343,6 +343,8 @@
+       DOUBLE PRECISION CP188A1_CHK_SIGEFF(3,4)
+       DOUBLE PRECISION PW_OLD_EFF, SN_OLD_EFF, EPSV_OLD_EFF
+       DOUBLE PRECISION CAP_REF_SEED
++      DOUBLE PRECISION CAP_REF_USE, CAP_REF_VALID_OUT
++      DOUBLE PRECISION CAP_REF_FALLBACK_FLAG
+       DOUBLE PRECISION PW_ANCHOR_REF, SN_ANCHOR_REF
+       DOUBLE PRECISION Y_SPAN_ANCHOR
+       DOUBLE PRECISION PW_GUARD, SN_GUARD
+@@ -1086,6 +1088,10 @@
+ C The SVARS array stores the last converged state for each Gauss point.
+ C We read the current Gauss-point block here and update only that block.
+          CALL UPS_SVARS_READ(SVARS, NSVARS, IGP, NSVARGP, SV_GP_OLD)
++         CALL E2_CAPREF_COMMITTED_SELECT(SV_GP_OLD(13),
++     1      SV_GP_OLD(14), SV_GP_OLD(5), SV_GP_OLD(1),
++     2      CAP_REF_USE, CAP_REF_VALID_OUT,
++     3      CAP_REF_FALLBACK_FLAG)
+          CALL UPS_CP170_SVARS_RECON_AUDIT(KSTEP, KINC, JELEM, IGP,
+      1      NSVARGP, SV_GP_OLD)
+          SIGEFF_OLD_GP(1) = SV_GP_OLD(10)
+@@ -1889,7 +1895,7 @@
+      1           SIGEFF_GP, SIGEFF_OLD_GP, DTAN,
+      2           0.0D0, PW_GP, SN_GP, PC_GP,
+      3           0.0D0, PW_OLD_EFF, SN_OLD_EFF, SV_GP_OLD(4),
+-     4           SV_GP_OLD(13), SV_GP_OLD(14), 0.0D0, 0.0D0,
++     4           CAP_REF_USE, CAP_REF_VALID_OUT, 0.0D0, 0.0D0,
+      5           GPW, GSN, KABS_GP, KRW_GP, KRN_GP, DPC_DSN,
+      6           X_GP, Y_GP, N, PROPS,
+      7           JELEM, KSTEP, KINC, IGP, DEBUG_UEL,
+@@ -1965,7 +1971,7 @@
+      1           SIGEFF_GP, SIGEFF_OLD_GP, DTAN,
+      2           PEQ_GP, PW_GP, SN_GP, PC_GP,
+      3           SV_GP_OLD(5), PW_OLD_EFF, SN_OLD_EFF, SV_GP_OLD(4),
+-     4           SV_GP_OLD(13), SV_GP_OLD(14), DPEQ_DPW, DPEQ_DSN,
++     4           CAP_REF_USE, CAP_REF_VALID_OUT, DPEQ_DPW, DPEQ_DSN,
+      5           GPW, GSN, KABS_GP, KRW_GP, KRN_GP, DPC_DSN,
+      6           X_GP, Y_GP, N, PROPS,
+      7           JELEM, KSTEP, KINC, IGP, DEBUG_UEL,
+@@ -2150,13 +2156,13 @@
+      1        .AND. KSTEP .GE. 2)) THEN
+             CALL UPS_BUILD_SVARS_NEW(PW_GP, SN_GP, SW_GP, PC_GP,
+      1           PEQ_GP, EPSV_GP, PHI_GP, KABS_GP, CF_GP,
+-     2           SIGEFF_GP, SV_GP_NEW)
++     2           SIGEFF_GP, CAP_REF_USE, CAP_REF_VALID_OUT,
++     3           SV_GP_NEW)
+             DO I = 33, 48
+                SV_GP_NEW(I) = SV_GP_OLD(I)
+             END DO
+             IF (DBG_CAPREF_STATE_SEED_FLAG .GT. 0.5D0) THEN
+-               CAP_REF_SEED = PEQ_GP - PW_GP
+-               SV_GP_NEW(13) = CAP_REF_SEED
++               SV_GP_NEW(13) = CAP_REF_USE
+                SV_GP_NEW(14) = 1.0D0
+                IF (DBG_CAPREF_STATE_SEED_FORCE_FLAG .GT. 0.5D0) THEN
+                   SV_GP_NEW(1)  = PW_GP
+@@ -2171,7 +2177,7 @@
+                   SV_GP_NEW(10) = SIGEFF_GP(1)
+                   SV_GP_NEW(11) = SIGEFF_GP(2)
+                   SV_GP_NEW(12) = SIGEFF_GP(3)
+-                  SV_GP_NEW(13) = PEQ_GP - PW_GP
++                  SV_GP_NEW(13) = CAP_REF_USE
+                   SV_GP_NEW(14) = 1.0D0
+                END IF
+             END IF
+@@ -7732,20 +7738,7 @@
+          PEQ_REF = PEQ_REF_STEP(IGP)
+          PEQ_USE = PEQ_GP - PEQ_REF
+       ELSE IF (DBG_R1B_PEQ_CAPREF) THEN
+-         IF (JELEM .GT. MAXE_CAP) THEN
+-            WRITE(*,*) 'ERROR CAP_REF JELEM exceeds MAXE_CAP = ',
+-     1                 JELEM, MAXE_CAP
+-            STOP
+-         END IF
+-         IF (CAP_REF_INIT(JELEM,IGP) .NE. 1) THEN
+-            IF (CAP_REF_FLAG .GT. 0.5D0) THEN
+-               CAP_REF_EGP(JELEM,IGP) = CAP_REF_OLD
+-            ELSE
+-               CAP_REF_EGP(JELEM,IGP) = PEQ_OLD - PW_OLD
+-            END IF
+-            CAP_REF_INIT(JELEM,IGP) = 1
+-         END IF
+-         PEQ_REF = CAP_REF_EGP(JELEM,IGP)
++         PEQ_REF = CAP_REF_OLD
+          PEQ_CAPREF = PEQ_GP - PEQ_REF
+          PEQ_USE = PEQ_CAPREF
+          IF (DBG_R1B_PEQ_CAPREF_RAMP) THEN
+@@ -7755,23 +7748,7 @@
+             SIGEFF_OLD_NORM = DSQRT(SIGEFF_OLD(1)*SIGEFF_OLD(1)
+      1           + SIGEFF_OLD(2)*SIGEFF_OLD(2)
+      2           + SIGEFF_OLD(3)*SIGEFF_OLD(3))
+-            CAP_REF_VALID_LOCAL = 1.0D0
+-            IF (DABS(CAP_REF_FLAG) .LT. 0.5D0 .OR.
+-     1          DABS(PW_OLD) .LT. 1.0D-20 .OR.
+-     2          DABS(PEQ_OLD) .LT. 1.0D-20 .OR.
+-     3          SIGEFF_OLD_NORM .LT. 1.0D-20) THEN
+-               CAP_REF_VALID_LOCAL = 0.0D0
+-            END IF
+-            IF (CAP_REF_VALID_LOCAL .LT. 0.5D0) THEN
+-               CAP_REF_EGP(JELEM,IGP) = PEQ_GP - PW_GP
+-               PEQ_REF = CAP_REF_EGP(JELEM,IGP)
+-               PEQ_CAPREF = PEQ_GP - PEQ_REF
+-               PEQ_USE = PEQ_CAPREF
+-               CAP_REF_OLD = CAP_REF_EGP(JELEM,IGP)
+-               CAP_REF_FLAG = 1.0D0
+-               CAP_REF_FALLBACK_COUNT = CAP_REF_FALLBACK_COUNT + 1
+-               CAP_REF_FALLBACK_THIS_CALL = .TRUE.
+-            END IF
++            CAP_REF_VALID_LOCAL = CAP_REF_FLAG
+             PEQ_RAMP_LAMBDA = 1.0D0
+             IF (DBG_CAPRAMP_MODE_TAG(1:8) .EQ. 'constant') THEN
+                PEQ_RAMP_LAMBDA = CAPRAMP_FIXED_LAMBDA
+@@ -9865,15 +9842,32 @@
+ C The state layout is fixed intentionally. Future developers should
+ C append new quantities only after this block, so the meaning of the
+ C first 14 entries remains stable across versions.
++      SUBROUTINE E2_CAPREF_COMMITTED_SELECT(CREF, VALID,
++     1 PEQ_OLD, PW_OLD, CUSE, VOUT, FALLBACK)
++      IMPLICIT NONE
++      DOUBLE PRECISION CREF, VALID, PEQ_OLD, PW_OLD
++      DOUBLE PRECISION CUSE, VOUT, FALLBACK
++      FALLBACK = 0.0D0
++      IF (VALID .GE. 0.5D0) THEN
++         CUSE = CREF
++      ELSE
++         CUSE = PEQ_OLD - PW_OLD
++         FALLBACK = 1.0D0
++      END IF
++      VOUT = 1.0D0
++      RETURN
++      END
++
+       SUBROUTINE UPS_BUILD_SVARS_NEW(PW_GP, SN_GP, SW_GP, PC_GP,
+      1 PEQ_GP, EPSV_GP, PHI_GP, KABS_GP, CF_GP, SIGEFF_GP,
+-     2 SV_GP_NEW)
++     2 CAP_REF_USE, CAP_REF_VALID_OUT, SV_GP_NEW)
+ 
+       IMPLICIT NONE
+       INTEGER I
+       DOUBLE PRECISION PW_GP, SN_GP, SW_GP, PC_GP, PEQ_GP
+       DOUBLE PRECISION EPSV_GP, PHI_GP, KABS_GP, CF_GP
+       DOUBLE PRECISION SIGEFF_GP(3), SV_GP_NEW(48)
++      DOUBLE PRECISION CAP_REF_USE, CAP_REF_VALID_OUT
+ 
+       SV_GP_NEW(1)  = PW_GP
+       SV_GP_NEW(2)  = SN_GP
+@@ -9887,8 +9881,8 @@
+       SV_GP_NEW(10) = SIGEFF_GP(1)
+       SV_GP_NEW(11) = SIGEFF_GP(2)
+       SV_GP_NEW(12) = SIGEFF_GP(3)
+-      SV_GP_NEW(13) = PEQ_GP - PW_GP
+-      SV_GP_NEW(14) = 1.0D0
++      SV_GP_NEW(13) = CAP_REF_USE
++      SV_GP_NEW(14) = CAP_REF_VALID_OUT
+       DO I = 15, 48
+          SV_GP_NEW(I) = 0.0D0
+       END DO

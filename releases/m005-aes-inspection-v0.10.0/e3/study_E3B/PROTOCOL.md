@@ -1,0 +1,9 @@
+# E3B: technical trace-output correction, not a changed scientific test
+
+2026-09-28, fixed before the correction runs. The four E3 solves completed, but the observer's relative file was not retained in the job directory. They are ineligible for cache/state inference. The reused E2 runner checked native completion but not the new trace: the missing early trace gate is a protocol implementation deviation. Preserve all four runs and do not count them as four successful trace replications. The temporary-directory explanation is a suspected cause, not a directly observed deletion event.
+
+The user's current authorization covers resolving these evidence questions and completing the manuscript. This explicitly documented technical amendment permits at most TWO additional single-core host solves, 600 seconds each, not an unlimited retry or parameter search. It does not modify or extend the previously user-capped E2 correction batch. Numerical source expressions, state initialization, paths, controls and comparison criteria remain identical to E3. Only an absolute observer output path and the trace-admission gate are changed. If the first trace is unavailable or incomplete, STOP; no further repair batch is authorized by this protocol.
+
+R01: C0/P0; R02: C0/P1. No additional numerical repeat beyond these two. Fresh trace repeatability cannot be claimed. The four E3 runs remain available for native U/RF observer checks only. The causal criteria and readback limits are those of E3/PROTOCOL.md. In particular, absence of a cache write during rejection does not prove all histories safe. Do not introduce a cache poison, weaken the informed conventional comparator, or call candidate SVARS accepted state.
+
+Output: full binary64 element-call trace with common-input and beginning-state comparisons, native STA/MSG and U/RF, source diff/hashes, all negative outcomes. No external publication or submission.

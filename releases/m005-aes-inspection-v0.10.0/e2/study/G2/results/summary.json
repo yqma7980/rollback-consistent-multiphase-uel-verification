@@ -1,0 +1,176 @@
+{
+  "implementation_count": 1,
+  "existing_state_count": 2,
+  "controlled_conditions": 7,
+  "records": 14,
+  "new_historical_defects": 0,
+  "new_independent_implementations": 0,
+  "fresh_driver_processes": 2,
+  "all_four_outputs_byte_identical": true,
+  "replay": [
+    {
+      "state": "1",
+      "rhs_maxabs": ".000000000000000",
+      "matrix_maxabs": ".000000000000000",
+      "candidate_maxabs": ".000000000000000"
+    },
+    {
+      "state": "2",
+      "rhs_maxabs": ".000000000000000",
+      "matrix_maxabs": ".000000000000000",
+      "candidate_maxabs": ".000000000000000"
+    }
+  ],
+  "diagnostic_decisions_identical": 14,
+  "design_reference_concordance": 14,
+  "not_independent_external_validation": true,
+  "not_full_jacobian_coverage": true,
+  "input_hashes": {
+    "panel_A.csv": "3cabb12ae4b9ffeaeb7799a45b241be4cefc920bef71ceeb249ad84ccef7de3b",
+    "panel_A.csv.context.csv": "b1d397779ea9e69b08c81c2f0f80f3f21e7bef795fce6982fa811aee0f83793f",
+    "panel_A.csv.matrix.csv": "25cfdc0fac1055dadd5a1a71fb4fa5496046b4479c8836b55a796fb0d0dc4a24",
+    "panel_A.csv.replay.csv": "319e52d48369431c4294530d1aaacbcac326cd232231f6b509f6cfae9f0ebf96"
+  },
+  "decisions": [
+    {
+      "record_id": "c68c49c5c59d044f",
+      "state": 1,
+      "scenario": 1,
+      "admission": "ADMITTED",
+      "raw_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "matched_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "77883d2e048b00ab",
+      "state": 1,
+      "scenario": 2,
+      "admission": "ADMITTED",
+      "raw_derivative": "MISMATCH_OR_UNRESOLVED",
+      "matched_derivative": "MISMATCH_OR_UNRESOLVED",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "b48284dda4d16150",
+      "state": 1,
+      "scenario": 3,
+      "admission": "CONTEXT_MISMATCH_REEVALUATE",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "bd59012e24038db9",
+      "state": 1,
+      "scenario": 4,
+      "admission": "MATRIX_OBJECT_MISMATCH",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "NOT_ADMISSIBLE",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "afcd73660c2ef86a",
+      "state": 1,
+      "scenario": 5,
+      "admission": "CONTEXT_MISMATCH_REEVALUATE",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "MISMATCH_OR_UNRESOLVED",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "7cafbf0fab99dfb2",
+      "state": 1,
+      "scenario": 6,
+      "admission": "INSUFFICIENT_PROVENANCE",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "NOT_ADMISSIBLE",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "c219255f89b29fe1",
+      "state": 1,
+      "scenario": 7,
+      "admission": "ADMITTED",
+      "raw_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "matched_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "3ebd4ac44e8727ef",
+      "state": 2,
+      "scenario": 1,
+      "admission": "ADMITTED",
+      "raw_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "matched_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "09101868853e43f7",
+      "state": 2,
+      "scenario": 2,
+      "admission": "ADMITTED",
+      "raw_derivative": "MISMATCH_OR_UNRESOLVED",
+      "matched_derivative": "MISMATCH_OR_UNRESOLVED",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "eec5dee3a5ef111c",
+      "state": 2,
+      "scenario": 3,
+      "admission": "CONTEXT_MISMATCH_REEVALUATE",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "d3acdddb6c64362b",
+      "state": 2,
+      "scenario": 4,
+      "admission": "MATRIX_OBJECT_MISMATCH",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "NOT_ADMISSIBLE",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "d3b5513ca27103e6",
+      "state": 2,
+      "scenario": 5,
+      "admission": "CONTEXT_MISMATCH_REEVALUATE",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "MISMATCH_OR_UNRESOLVED",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "504daadfd514b438",
+      "state": 2,
+      "scenario": 6,
+      "admission": "INSUFFICIENT_PROVENANCE",
+      "raw_derivative": "NOT_ADMISSIBLE",
+      "matched_derivative": "NOT_ADMISSIBLE",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    },
+    {
+      "record_id": "5a9d1bd16689dd79",
+      "state": 2,
+      "scenario": 7,
+      "admission": "ADMITTED",
+      "raw_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "matched_derivative": "CONSISTENT_IN_TESTED_DIRECTIONS",
+      "arms_identical": true,
+      "design_reference_concordant": true
+    }
+  ]
+}

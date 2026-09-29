@@ -1,0 +1,4 @@
+ABAQUS Warning: Recursive loop detected when expanding environment variables:
+[PUBLIC REDACTION: local PATH inventory omitted.]
+Variable will be skipped.
+

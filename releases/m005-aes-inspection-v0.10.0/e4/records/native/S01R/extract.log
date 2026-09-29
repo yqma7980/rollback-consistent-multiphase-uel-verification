@@ -1,0 +1,28 @@
+ABAQUS Warning: Recursive loop detected when expanding environment variables:
+[PUBLIC REDACTION: local PATH inventory omitted.]
+Variable will be skipped.
+
+Traceback (most recent call last):
+  File "F:\M005_E4_runtime_20260929\S01R\extract_odb.py", line 23, in <module>
+    with open(sys.argv[2],'w') as f: json.dump(rows,f,indent=2)
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 429, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "C:\Program Files\SIMULIA\EstProducts\2026\win_b64\tools\SMApy\python3.10\lib\json\encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable

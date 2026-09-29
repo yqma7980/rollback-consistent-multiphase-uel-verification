@@ -1,0 +1,34 @@
+{
+  "id": "Q02",
+  "deck": "A_P0",
+  "attempt": 2,
+  "utc": "2026-09-29T04:14:28.891506+00:00",
+  "timeout": 600,
+  "env": {
+    "TEMP": "F:\\M005_E5_runtime_20260929\\Q02\\temp",
+    "TMP": "F:\\M005_E5_runtime_20260929\\Q02\\temp",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "M005_E4_TRACE": "F:\\M005_E5_runtime_20260929\\Q02\\trace.csv"
+  },
+  "input_hashes": {
+    "PROTOCOL.md": "c5a88340a92bba09c775c0e756443ad8556b447ebda5ca3d9cab78152e8c23d7",
+    "prepare.py": "e8a989c2418dfa5eae5181ad4acbdef0b0ddb0abf771448845964c4c5b7762b4",
+    "host.py": "608eba81f1a34add555ce49a9790342503370739297807634727d9824c51309d",
+    "analyze.py": "7c39e91b9e1c964727a97714d1b751a8e36fe0952e6266d920a9e53adabcb4b2",
+    "src\\j2core.for": "c6ce93664a27f411188e263bdde7b0f3bb3e2821e26414e84681e1c80eefa970",
+    "src\\umat.for": "ba08df48dc77621c65424498316906e1b6902f7ababb136599c24d303f7100f8",
+    "reference\\j2_reference.py": "a28eb9145c1934442f4b49415ee13543ab0fe6f2c6e5dec51c615f9372305e72",
+    "decks\\A_P0.inp": "b90bc241d4bd2b1a616d2c9b317863698b1f4b5bf35dae02fed9d31e3e0faabd",
+    "decks\\A_P1.inp": "5832d89897a4d177dc6c90f27c1cb87cf9d33e8706806d0ded818426db409bae",
+    "decks\\BUILTIN_P0.inp": "acb60a31ad41145dd794154c67f2a78616dfc97d8644572819191868cef75559",
+    "decks\\B_P0.inp": "243a646db0a31ee88be444e360c4c135e157ea95702c890a36bb83430abf0f9c",
+    "decks\\B_P1.inp": "aa91a6eb6d3b29609c5079679ec62974508425ab52bfa45505c926f5e5f6c718",
+    "decks\\C_P0.inp": "a324cff6a232d625c2c49fb91221ea99f54915bc0ddc222269619301009454e4",
+    "decks\\C_P1.inp": "070ed4d6c1d61e948307ac9b8e5a7c552a1af6f437f0cfea6a51b101dd655ba0",
+    "decks\\D_P0.inp": "f5a7c312f2721df34e41da2d29830cfc1a1c75d7c9120c51b8d89eadc2bc23a9",
+    "decks\\D_P1.inp": "69157b338793dca66d39b0ba9c642e57be670dc5e5594c90f94fe92659f0b228",
+    "extract_odb.py": "a465586c5eafb14d364bfff4a1a5f035d0579a59c5840cbf53fc7d532811e1aa"
+  },
+  "deck_sha": "b90bc241d4bd2b1a616d2c9b317863698b1f4b5bf35dae02fed9d31e3e0faabd"
+}
