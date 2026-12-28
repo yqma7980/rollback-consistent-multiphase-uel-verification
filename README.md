@@ -1,4 +1,4 @@
-# Perturbation Analysis, Unobservability, and Residual-Jacobian Verification Under Step Cutbacks in Nonlinear Finite-Element Analysis (v1.0.1)
+# Perturbation Analysis, Unobservability, and Residual-Jacobian Verification Under Step Cutbacks in Nonlinear Finite-Element Analysis (v1.0.2)
 
 Public reproducibility repository supporting the manuscript:
 
@@ -8,10 +8,10 @@ Public reproducibility repository supporting the manuscript:
 ## Persistent Identifiers
 
 - **GitHub Repository**: https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification
-- **Zenodo v1.0.1 Version DOI**: https://doi.org/10.5281/zenodo.25702233
+- **Zenodo v1.0.2 Version DOI**: https://doi.org/10.5281/zenodo.25702233
 - **Zenodo Concept DOI ("Cite all versions")**: https://doi.org/10.5281/zenodo.21773370
 
-## Quick Start: One-Command Multi-Scale BVP & Pure-Vector Figure Reproduction (`v1.0.1`)
+## Quick Start: One-Command Multi-Scale BVP & Pure-Vector Figure Reproduction (`v1.0.2`)
 
 Requires Python >= 3.11 with `numpy`, `scipy`, `matplotlib`, and `PyMuPDF` (`fitz`):
 
@@ -29,7 +29,7 @@ python cas_bvp_suite/scripts/build_cas_figures.py
 
 ## Repository Structure
 
-- `cas_bvp_suite/`: Multi-element structural & poromechanical BVP drivers, pure-vector `Fig1`–`Fig7` builders, verified JSON field outputs, and `MANIFEST_CAS_V1_SHA256.csv`.
+- `cas_bvp_suite/`: Multi-element structural & poromechanical BVP drivers, native Abaqus/Standard 2026 `CPE4` (`M1`–`M3`) cross-verification decks & Fortran `UMAT` (`native_abaqus_plate/`), pure-vector `Fig1`–`Fig7` builders, verified JSON field outputs, and `MANIFEST_CAS_V1_SHA256.csv`.
 - `native_abaqus_e5/`: Native Abaqus/Standard input decks, Fortran UMAT source, extracted ODB field records (`R01`–`R07`, `T01`–`T02`), subroutine call traces, and summary tables.
 - `src/`: Verified Fortran `UEL` constitutive and element kernel (`UEL_TWOPHASE_UPS_PAPER1_REVIEW.for`) and standalone integrated FD test harness (`wp10_i5_integrated_fd_harness.F90`).
 - `evidence/` & `host_evidence/`: Elemental active-set directional FD datasets (`wp09`, `wp10`), 48-slot state-ownership audit ledger, and host rollback replay records (`WP08`).

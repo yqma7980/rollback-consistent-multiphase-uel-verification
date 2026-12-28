@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or benchmark archive, please cite the archived release and associated manuscript."
 title: "Reproducibility archive for: Perturbation analysis, unobservability, and residual-Jacobian verification under step cutbacks in nonlinear finite-element analysis"
-version: "1.0.1"
+version: "1.0.2"
 date-released: 2026-12-28
 authors:
   - family-names: Sun

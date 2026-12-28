@@ -1,7 +1,7 @@
 {
   "title": "Reproducibility archive for: Perturbation analysis, unobservability, and residual-Jacobian verification under step cutbacks in nonlinear finite-element analysis",
   "upload_type": "software",
-  "description": "Version 1.0.0 open reproducibility archive containing Fortran UMAT/UEL verification kernels, native Abaqus/Standard ODB field and trace records, standalone multi-mesh statically indeterminate perforated J2 plate (162-2,178 DOFs) and coupled u-pw-Sn multiphase poromechanical (60-612 DOFs) BVP drivers, Biot Schur-complement spectral audits, and pure-vector figure builders (Fig1-Fig7).",
+  "description": "Version 1.0.2 open reproducibility archive containing Fortran UMAT/UEL verification kernels, native Abaqus/Standard 2026 C3D8 and three-mesh CPE4 perforated-plate (M1-M3, 162-2,178 DOFs) cross-verification decks and ODB records, standalone multi-mesh perforated J2 plate and coupled u-pw-Sn multiphase poromechanical (60-612 DOFs) BVP drivers, Biot Schur-complement spectral audits, and pure-vector figure builders (Fig1-Fig7) supporting the companion manuscript.",
   "creators": [
     {
       "name": "Sun, Weiji",
@@ -43,6 +43,6 @@
       "scheme": "url"
     }
   ],
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publication_date": "2026-12-28"
 }

@@ -534,9 +534,9 @@ def build_fig5():
             np.array([max(grp[h]) for h in hs]),
         )
 
-    fig = plt.figure(figsize=(PAGE_W, 6.75))
+    fig = plt.figure(figsize=(PAGE_W, 6.95))
     gs = fig.add_gridspec(2, 2, height_ratios=[1.05, 1.0], hspace=0.66, wspace=0.36,
-                          left=0.11, right=0.96, top=0.97, bottom=0.10)
+                          left=0.11, right=0.96, top=0.97, bottom=0.145)
     ax_a = fig.add_subplot(gs[0, 0])
     ax_b = fig.add_subplot(gs[0, 1])
     ax_c = fig.add_subplot(gs[1, :])
@@ -597,7 +597,8 @@ def build_fig5():
     ax_c.set_ylim(1e-18, 50.0)
     ax_c.set_ylabel(r"Best rel. $L_2$ error")
     ax_c.legend(loc="upper right", ncol=2, frameon=True, facecolor="white", edgecolor=GRID, fontsize=BASE_PT)
-    add_subcaption(fig, ax_c, "(c) Active-set disambiguation of binary64 cancellation on clipped branches", y_offset_pt=-28.0)
+    add_subcaption(fig, ax_c, "(c) Active-set disambiguation of binary64 cancellation on clipped branches", y_offset_pt=-24.0)
+    fig.text(0.5, 0.016, "\u00a0", ha="center", va="bottom", fontsize=4.0, color="white")
 
     export_fig(fig, "Fig5")
 
@@ -610,9 +611,9 @@ def build_fig6(exp_data: dict):
     p3 = poro[-1]["newton_comparison"]
     patch_rows = read_csv_rows(EVIDENCE / "wp10_i6_patch_results_run1.csv")
 
-    fig = plt.figure(figsize=(PAGE_W, 6.75))
+    fig = plt.figure(figsize=(PAGE_W, 6.95))
     gs = fig.add_gridspec(2, 2, height_ratios=[1.05, 1.0], hspace=0.64, wspace=0.36,
-                          left=0.11, right=0.96, top=0.97, bottom=0.12)
+                          left=0.11, right=0.96, top=0.97, bottom=0.145)
     ax_a = fig.add_subplot(gs[0, 0])
     ax_b = fig.add_subplot(gs[0, 1])
     ax_c = fig.add_subplot(gs[1, :])
@@ -682,7 +683,8 @@ def build_fig6(exp_data: dict):
     ax_c.set_ylim(1e-18, 2e3)
     ax_c.set_ylabel("Discrepancy")
     ax_c.legend(loc="upper left", ncol=3, frameon=True, facecolor="white", edgecolor=GRID, fontsize=BASE_PT)
-    add_subcaption(fig, ax_c, "(c) Patch closure (13/13) and cutback commutator detection (C1–C3)", y_offset_pt=-28.0)
+    add_subcaption(fig, ax_c, "(c) Patch closure (13/13) and cutback commutator detection (C1–C3)", y_offset_pt=-24.0)
+    fig.text(0.5, 0.016, "\u00a0", ha="center", va="bottom", fontsize=4.0, color="white")
 
     export_fig(fig, "Fig6")
 
