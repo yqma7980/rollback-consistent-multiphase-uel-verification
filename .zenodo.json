@@ -1,46 +1,48 @@
 {
-    "title":  "Rollback-consistent multiphase UEL verification artifact",
-    "upload_type":  "software",
-    "description":  "Public reproducibility artifact with evidence-bounded code, frozen inputs, figure data and selected host records. It is self-contained for figure reconstruction but does not establish engineering qualification or full-domain conservation.",
-    "creators":  [
-                     {
-                         "name":  "Sun, Weiji",
-                         "affiliation":  "School of Mechanics and Engineering, Liaoning Technical University"
-                     },
-                     {
-                         "name":  "Ma, Yangqi",
-                         "affiliation":  "School of Mechanics and Engineering, Liaoning Technical University"
-                     },
-                     {
-                         "name":  "Liang, Bing",
-                         "affiliation":  "School of Mechanics and Engineering, Liaoning Technical University"
-                     },
-                     {
-                         "name":  "He, Shi",
-                         "affiliation":  "China Coal Research Institute"
-                     },
-                     {
-                         "name":  "Liang, Bo",
-                         "affiliation":  "School of Mechanics and Engineering, Liaoning Technical University"
-                     }
-                 ],
-    "access_right":  "open",
-    "license":  "cc-by-4.0",
-    "keywords":  [
-                     "Abaqus",
-                     "user element",
-                     "multiphase poromechanics",
-                     "rollback consistency",
-                     "Jacobian verification",
-                     "numerical reproducibility"
-                 ],
-    "related_identifiers":  [
-                                {
-                                    "identifier":  "https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification",
-                                    "relation":  "isSupplementTo",
-                                    "scheme":  "url"
-                                }
-                            ],
-    "version":  "0.8.2",
-    "publication_date":  "2026-08-03"
+  "title": "Reproducibility archive for: Perturbation analysis, unobservability, and residual-Jacobian verification under step cutbacks in nonlinear finite-element analysis",
+  "upload_type": "software",
+  "description": "Version 1.0.0 open reproducibility archive containing Fortran UMAT/UEL verification kernels, native Abaqus/Standard ODB field and trace records, standalone multi-mesh statically indeterminate perforated J2 plate (162-2,178 DOFs) and coupled u-pw-Sn multiphase poromechanical (60-612 DOFs) BVP drivers, Biot Schur-complement spectral audits, and pure-vector figure builders (Fig1-Fig7).",
+  "creators": [
+    {
+      "name": "Sun, Weiji",
+      "orcid": "0000-0003-0106-6303",
+      "affiliation": "School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China"
+    },
+    {
+      "name": "Ma, Yangqi",
+      "orcid": "0009-0004-7661-0558",
+      "affiliation": "College of Mining, Liaoning Technical University, Fuxin 123000, China; School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China"
+    },
+    {
+      "name": "Liang, Bing",
+      "affiliation": "School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China"
+    },
+    {
+      "name": "He, Shi",
+      "affiliation": "China Coal Research Institute, Beijing 100013, China"
+    },
+    {
+      "name": "Liang, Bo",
+      "affiliation": "School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "nonlinear finite elements",
+    "code verification",
+    "residual-Jacobian consistency",
+    "solver cutback and rollback",
+    "residual stress lock-in",
+    "coupled poromechanics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-28"
 }

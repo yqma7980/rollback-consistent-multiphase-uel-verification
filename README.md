@@ -1,97 +1,46 @@
-# Rollback-consistent multiphase UEL verification
+# Perturbation Analysis, Unobservability, and Residual-Jacobian Verification Under Step Cutbacks in Nonlinear Finite-Element Analysis (v1.0.0)
 
-## Current inspection release
+Public reproducibility repository supporting the manuscript:
 
-The additional E2-E5 records supporting **State-conditioned residual-Jacobian
-verification for rollback-sensitive nonlinear finite-element implementations**
-are in [m005-aes-inspection-v0.10.0](https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification/releases/tag/m005-aes-inspection-v0.10.0).
-Read the [release README](releases/m005-aes-inspection-v0.10.0/README.md) for
-file roles, negative evidence, original/public hashes, redactions and exclusions.
-The release supports inspection, not complete cross-machine solver reproduction.
-It has no new Zenodo DOI. The DOI below identifies only historical v0.8.2.
+> **Perturbation analysis, unobservability, and residual–Jacobian verification under step cutbacks in nonlinear finite-element analysis**  
+> Weiji Sun\*, Yangqi Ma, Bing Liang, Shi He, and Bo Liang
 
-Earlier v0.9.0 records are retained unchanged. The root `MANIFEST_SHA256.csv`
-and figure-building instructions below describe the historical v0.8.2 artifact,
-not this updated README or the later release directories. Each later release
-has its own manifest. Historical manuscript files are not the current E5 paper.
+## Persistent Identifiers
 
-## Historical artifact description (v0.8.2)
+- **GitHub Repository**: https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification
+- **Zenodo Concept DOI**: https://doi.org/10.5281/zenodo.21773371
 
-The historical artifact supported the manuscript:
+## Quick Start: One-Command Multi-Scale BVP & Pure-Vector Figure Reproduction (`v1.0.0`)
 
-"State-conditioned residual-Jacobian verification of a multiphase
-poromechanics user element"
+Requires Python >= 3.11 with `numpy`, `scipy`, `matplotlib`, and `PyMuPDF` (`fitz`):
 
-The archived Zenodo record retains its original artifact title,
-"Rollback-consistent multiphase UEL verification artifact."
+```bash
+python cas_bvp_suite/scripts/run_cas_experiments.py
+python cas_bvp_suite/scripts/build_cas_figures.py
+```
 
-The manuscript title was revised during development; the archived scientific
-evidence and DOI remain unchanged.
+`run_cas_experiments.py` executes all three cross-verified studies (~27 s on a single CPU thread) and writes `cas_bvp_suite/results/cas_experiments_summary.json` and `perforated_plate_M3_fields.json`:
+1. **Study 1 — Closed-Form Corollary 1 vs. Native Abaqus/Standard Parity**: Verifies analytical $J_2$ branch-shift displacement and plastic-strain formulas against frozen Abaqus/Standard ODB records (`releases/m005-aes-inspection-v0.10.0/e5/`) to `2.36e-11 mm` and exact erasure load `725.25 N`.
+2. **Study 2 — Three-Mesh Statically Indeterminate Perforated $J_2$ Plate BVP (`M1`–`M3`, `162`–`2,178` DOFs)**: Full $2\times 2$ factorial (`Arms A–D`) over ramp -> aborted overshoot cutback -> retry -> peak -> complete unloading (`0 MPa`), demonstrating `28.03 MPa` permanent self-equilibrating von Mises residual-stress lock-in and `+8.97%` permanent hole deformation under `0/320` smooth FD failures (`||C_RB||_rel = 6.92e-2`).
+3. **Study 3 — Three-Mesh Coupled `u - p_w - S_n` Multiphase Poromechanics BVP (`P1`–`P3`, `60`–`612` DOFs)**: Demonstrates mesh-independent quadratic Newton convergence (`q = 1.971–2.013` in `4–5` iterations) of nondimensionally scaled exact `J_phys`, direct Biot Schur-complement `O(h_e^-2)` operator blowup (`theta_num = 0.5292 -> 1.9977 -> 7.7934`, four-digit spectral contraction parity `0.3361, 0.6574, 0.8837`, `19 -> 48 -> 149` linear iterations) under legacy `+10^-12 I_16` diagonal guards, and injection-surge cutback commutator detection.
 
-Historical manuscript version at the preceding update: v1.9. The manuscript and figure files in this
-repository's v0.8.2 artifact retain their historical version and should not
-be mistaken for the v1.9 submission files.
+`build_cas_figures.py` regenerates all seven pure-vector publication figures (`cas_bvp_suite/figures/Fig1.pdf`–`Fig7.pdf`) and runs automated PyMuPDF font, minimum-point-size (`>= 7.0 pt`), zero-raster, and zero-Type-3 verification.
 
-## Persistent identifiers
+## Repository Structure
 
-- GitHub: https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification
-- Archived release: https://doi.org/10.5281/zenodo.21773371
-- DOI: 10.5281/zenodo.21773371
+- `cas_bvp_suite/`: `v1.0.0` multi-element structural & poromechanical BVP drivers, pure-vector `Fig1`–`Fig7` builders, verified JSON field outputs, and `MANIFEST_CAS_V1_SHA256.csv`.
+- `src/`: Verified Fortran `UEL`/`UMAT` constitutive and element kernels and standalone test harnesses.
+- `evidence/` & `releases/m005-aes-inspection-v0.10.0/`: Frozen native Abaqus/Standard ODB field extractions (`R01`–`R07`, `T01`–`T02`), subroutine call traces, elemental active-set directional FD datasets (`wp09`, `wp10`), and historical `MANIFEST_SHA256.csv` checksums (preserved intact so `python scripts/smoke_test_v082.py` continues to pass).
+- `inputs/` & `preregistration/`: Prespecified perturbation directions, affine states, and branch protocols.
 
-## Rebuild the figures
+## Authors and Affiliations
 
-Python 3.12 with NumPy 2.4.3 and Matplotlib 3.10.8 is the frozen figure
-environment. Run:
-
-    python -m pip install -r requirements-figures.txt
-    python scripts/smoke_test_v082.py
-
-The smoke test verifies MANIFEST_SHA256.csv, rebuilds six main and twelve
-supplementary figures from the distributed CSV files, and compares all
-PDF/SVG/PNG outputs with EXPECTED_FIGURE_HASHES.csv.
-
-## Contents
-
-- src/: byte-preserved I5 UEL source and integrated standalone harness.
-- inputs/: frozen states, directions, branches, and benchmark manifests.
-- evidence/: all CSV inputs consumed by the figure builders.
-- scripts/: package-relative v0.8.2 figure builders and smoke test.
-- generated/: expected figures and machine-readable layout audits.
-- preregistration/: principal frozen verification protocols.
-- host_evidence/WP08/: available repaired-build inputs, logs, parsed outputs,
-  source material, and evidence-boundary notes. Local launchers are excluded.
-- manuscript/: v0.8.2 manuscript and supplementary-information sources/PDFs.
-- MANIFEST_SHA256.csv: byte count and SHA-256 for every distributed object
-  except the manifest itself.
-
-## Evidence boundary
-
-The package is self-contained for figure reconstruction. Numerical regeneration
-is not a one-command cross-platform workflow because it requires licensed
-Abaqus 2026 and Intel Fortran. The available host archive does not contain the
-complete unsafe-versus-repaired Abaqus replay. The strict mixed finite-
-difference record remains 36/39; the three lower-clip series are supplemented,
-not overwritten, by active-set and higher-precision evidence. Newton order, a
-common basin, full-domain accepted-state conservation, mesh/time convergence,
-engineering qualification, and production readiness remain unestablished.
-
-The UEL source contains dormant generic C:\abq_runs diagnostic fallback
-strings. They are retained solely to preserve the verified source SHA-256.
-Registered diagnostic routes must remain unset for the reported physical runs.
-
-## Authors
-
-Weiji Sun, Yangqi Ma, Bing Liang, Shi He, and Bo Liang.
-
-Affiliations:
-
-1. School of Mechanics and Engineering, Liaoning Technical University,
-   Fuxin, Liaoning 123000, China.
-2. China Coal Research Institute, Beijing 100013, China.
+- **Weiji Sun** (Corresponding Author, `sunweiji-1231@163.com`, ORCID: `0000-0003-0106-6303`): School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China.
+- **Yangqi Ma** (`15594667980@163.com`, ORCID: `0009-0004-7661-0558`): College of Mining, Liaoning Technical University, Fuxin 123000, China; School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China.
+- **Bing Liang**: School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China.
+- **Shi He**: China Coal Research Institute, Beijing 100013, China.
+- **Bo Liang**: School of Mechanics and Engineering, Liaoning Technical University, Fuxin 123000, China.
 
 ## License
 
-Code in src/ and scripts/ is released under the MIT License. Data,
-documentation, figures, and manuscript-supporting material are released under
-Creative Commons Attribution 4.0 International. Third-party trademarks and
-licensed Abaqus software are not included or licensed by this repository.
+Code in `cas_bvp_suite/scripts/`, `src/`, and `scripts/` is released under the MIT License (`LICENSE`). Benchmark datasets, field records, and figures are released under Creative Commons Attribution 4.0 International (`LICENSE-DATA`).

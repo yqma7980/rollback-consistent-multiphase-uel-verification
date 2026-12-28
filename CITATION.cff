@@ -1,15 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this artifact, please cite the archived release and associated manuscript."
-title: "Rollback-consistent multiphase UEL verification artifact"
-version: "0.8.2"
-date-released: 2026-08-03
+message: "If you use this software or benchmark archive, please cite the archived release and associated manuscript."
+title: "Reproducibility archive for: Perturbation analysis, unobservability, and residual-Jacobian verification under step cutbacks in nonlinear finite-element analysis"
+version: "1.0.0"
+date-released: 2026-12-28
 authors:
   - family-names: Sun
     given-names: Weiji
+    orcid: "https://orcid.org/0000-0003-0106-6303"
     affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
   - family-names: Ma
     given-names: Yangqi
-    affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
+    orcid: "https://orcid.org/0009-0004-7661-0558"
+    affiliation: "College of Mining, Liaoning Technical University; School of Mechanics and Engineering, Liaoning Technical University"
   - family-names: Liang
     given-names: Bing
     affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
@@ -22,6 +24,3 @@ authors:
 license: MIT
 url: "https://doi.org/10.5281/zenodo.21773371"
 repository-code: "https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.21773371"
