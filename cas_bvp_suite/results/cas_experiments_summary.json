@@ -1,6 +1,6 @@
 {
   "all_checks_passed": true,
-  "total_wall_s": 32.598,
+  "total_wall_s": 28.456,
   "summary_metrics": {
     "formula_500N_abaqus_diff_mm": 2.361587965113432e-11,
     "plate_M3_dofs": 2178,
@@ -54,7 +54,7 @@
         "n_nodes": 81,
         "n_dof": 162,
         "n_gp": 256,
-        "wall_s": 0.327,
+        "wall_s": 0.338,
         "arms": {
           "A": {
             "total_iters": 11,
@@ -377,7 +377,7 @@
         "n_nodes": 289,
         "n_dof": 578,
         "n_gp": 1024,
-        "wall_s": 1.105,
+        "wall_s": 1.067,
         "arms": {
           "A": {
             "total_iters": 14,
@@ -700,7 +700,7 @@
         "n_nodes": 1089,
         "n_dof": 2178,
         "n_gp": 4096,
-        "wall_s": 5.991,
+        "wall_s": 5.388,
         "arms": {
           "A": {
             "total_iters": 16,

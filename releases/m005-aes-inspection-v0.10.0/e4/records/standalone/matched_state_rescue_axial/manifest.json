@@ -1,8 +1,0 @@
-{
-  "queries_sha256": "7ff9c57c82ec335e9a47b960a91bc159a97cbfc2f93ddc7aef4df32bee7a432b",
-  "answers_sha256": "67d61534a0a607acacd03833fc7001aecf6db3ae82e2396d22f1936492614edf",
-  "executable_sha256": "36e31a866582878db7330424b095b17cc03167593966b6e1c70f81a8ec4c06b7",
-  "source_sha256": "c6ce93664a27f411188e263bdde7b0f3bb3e2821e26414e84681e1c80eefa970",
-  "rows": 8,
-  "exit_code": 0
-}

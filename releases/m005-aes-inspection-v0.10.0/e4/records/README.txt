@@ -1,1 +1,0 @@
-Local E4 inspection records, including failed attempts and negative outcomes. Manifest excludes itself and this README. Native ODB and compiled/commercial objects are excluded from this portable inspection ZIP but retained locally. This is not a complete cross-machine solver reproduction package. No public release or DOI was created.

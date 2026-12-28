@@ -2,7 +2,7 @@
 """Stage 5 Empirical & Mathematical Verification Suite for M-2026-005 (Computers & Structures S06).
 
 Executes three deterministic, cross-verified computational mechanics studies:
-1. Theorem 1 / Corollary 1 Analytical vs. Native Abaqus/Standard v0.10.0 Verification:
+1. Theorem 1 / Corollary 1 Analytical vs. Native Abaqus/Standard Verification:
    Verifies closed-form implicit sensitivity & branch-shift predictions against frozen Abaqus ODB & trace records
    (500 N retry +25.428% displacement shift, 4.604x plastic strain, and exact 725.252 N erasure threshold).
 2. Multi-Element Statically Indeterminate Structural BVP with 3-Level Mesh Refinement (M1: 64, M2: 256, M3: 1024 Q4 elements;
@@ -36,7 +36,7 @@ REPO_ROOT = SUITE_ROOT.parent
 OUT_DIR = SUITE_ROOT / "results"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-V010_E5 = REPO_ROOT / "releases" / "m005-aes-inspection-v0.10.0" / "e5"
+V010_E5 = REPO_ROOT / "native_abaqus_e5"
 
 
 # ==============================================================================
@@ -148,7 +148,7 @@ def von_mises(sig_gp: np.ndarray) -> np.ndarray:
 
 
 # ==============================================================================
-# STUDY 1: Closed-Form Theorem 1 / Corollary 1 vs. Native Abaqus v0.10.0
+# STUDY 1: Closed-Form Theorem 1 / Corollary 1 vs. Native Abaqus
 # ==============================================================================
 def run_study1_analytical_verification() -> dict:
     M_constrained = K_MAT + (4.0 / 3.0) * G_MAT  # 282692.3076923077 MPa

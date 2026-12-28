@@ -28,7 +28,7 @@ SUITE_ROOT = Path(__file__).resolve().parents[1]
 E5_PUB = SUITE_ROOT.parent
 EXP_DIR = SUITE_ROOT / "results"
 EVIDENCE = E5_PUB / "evidence"
-V010_E5 = E5_PUB / "releases" / "m005-aes-inspection-v0.10.0" / "e5"
+V010_E5 = E5_PUB / "native_abaqus_e5"
 
 FIG_DIR = SUITE_ROOT / "figures"
 PREVIEW_DIR = SUITE_ROOT / "figures_preview"

@@ -1,9 +1,0 @@
-{
-  "exit": 0,
-  "timeout": false,
-  "odb_sha256_before": "82bc4e80f885342395eb09780ed94e32c3f8d87eaec53720561dceb4b7add204",
-  "odb_sha256_after": "82bc4e80f885342395eb09780ed94e32c3f8d87eaec53720561dceb4b7add204",
-  "script_sha256": "a465586c5eafb14d364bfff4a1a5f035d0579a59c5840cbf53fc7d532811e1aa",
-  "output": "native_fields_v3.json",
-  "output_sha256": "c6d45e67a3b727c398a925cfe8b90425e08cefeeee4d43185228757df2ab2ff3"
-}
