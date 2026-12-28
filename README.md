@@ -8,7 +8,7 @@ Public reproducibility repository supporting the manuscript:
 ## Persistent Identifiers
 
 - **GitHub Repository**: https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification
-- **Zenodo v1.0.2 Version DOI**: https://doi.org/10.5281/zenodo.25702233
+- **Zenodo v1.0.2 Version DOI**: https://doi.org/10.5281/zenodo.25702796
 - **Zenodo Concept DOI ("Cite all versions")**: https://doi.org/10.5281/zenodo.21773370
 
 ## Quick Start: One-Command Multi-Scale BVP & Pure-Vector Figure Reproduction (`v1.0.2`)
