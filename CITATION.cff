@@ -22,5 +22,6 @@ authors:
     given-names: Bo
     affiliation: "School of Mechanics and Engineering, Liaoning Technical University"
 license: MIT
-url: "https://doi.org/10.5281/zenodo.21773371"
+doi: "10.5281/zenodo.25701948"
+url: "https://doi.org/10.5281/zenodo.25701948"
 repository-code: "https://github.com/yqma7980/rollback-consistent-multiphase-uel-verification"
